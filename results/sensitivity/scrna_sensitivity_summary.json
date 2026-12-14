@@ -1,0 +1,94 @@
+{
+  "all_hc_anchored_donors": {
+    "n_total": 34,
+    "n_neoplastic": 18,
+    "n_reactive": 16,
+    "cohorts": [
+      "E-MTAB-14010",
+      "GSE222830",
+      "GSE249445",
+      "GSE256088",
+      "GSE276583"
+    ],
+    "M2_XGBoost_AUROC": 0.8663,
+    "M2_XGBoost_AUPRC": 0.9133,
+    "M2_ElasticNet_AUROC": 0.8021,
+    "M2_ElasticNet_AUPRC": 0.8578
+  },
+  "untreated_whole_wbc_bm_baseline_sensitivity": {
+    "n_total": 24,
+    "n_neoplastic_baseline": 8,
+    "n_reactive": 16,
+    "M2_XGBoost_AUROC": 0.9844,
+    "M2_XGBoost_AUPRC": 0.9705,
+    "M2_ElasticNet_AUROC": 0.9219,
+    "M2_ElasticNet_AUPRC": 0.9306
+  },
+  "gse249445_avapritinib_kinetics": {
+    "T1_pre_mean_ENet": 0.1376,
+    "T2_on_tx_mean_ENet": 0.0328,
+    "T1_pre_mean_XGB": 0.1392,
+    "T2_on_tx_mean_XGB": 0.0343,
+    "CMML1_whole_WBC_XGB": 0.1236,
+    "CMML2_MNC_XGB": 0.0114,
+    "CMML3_CD14_XGB": 0.0725
+  },
+  "emtab14010_cell_level": [
+    {
+      "study_id": "E-MTAB-14010",
+      "clinical_group": "asthma_eos",
+      "arm": "reactive",
+      "cell_subset": "All_Cells",
+      "n_cells": 20478,
+      "Module_A_Reactive": 0.0414,
+      "Module_B_Clonal_TK": 0.0287,
+      "Module_C_BM_Immature": 0.0335,
+      "Net_Neoplastic_Index": -0.0103,
+      "Core_Eos_Lineage": 0.1852,
+      "BM_StageI_II_Imm": 0.0185,
+      "BM_StageIV_Mat": 0.1061
+    },
+    {
+      "study_id": "E-MTAB-14010",
+      "clinical_group": "healthy_eos",
+      "arm": "healthy",
+      "cell_subset": "All_Cells",
+      "n_cells": 53028,
+      "Module_A_Reactive": 0.0416,
+      "Module_B_Clonal_TK": 0.0296,
+      "Module_C_BM_Immature": 0.0324,
+      "Net_Neoplastic_Index": -0.0106,
+      "Core_Eos_Lineage": 0.2055,
+      "BM_StageI_II_Imm": 0.0186,
+      "BM_StageIV_Mat": 0.1093
+    },
+    {
+      "study_id": "E-MTAB-14010",
+      "clinical_group": "asthma_eos",
+      "arm": "reactive",
+      "cell_subset": "Putative_Eosinophils",
+      "n_cells": 18429,
+      "Module_A_Reactive": 0.0424,
+      "Module_B_Clonal_TK": 0.0292,
+      "Module_C_BM_Immature": 0.0339,
+      "Net_Neoplastic_Index": -0.0109,
+      "Core_Eos_Lineage": 0.1989,
+      "BM_StageI_II_Imm": 0.0186,
+      "BM_StageIV_Mat": 0.1098
+    },
+    {
+      "study_id": "E-MTAB-14010",
+      "clinical_group": "healthy_eos",
+      "arm": "healthy",
+      "cell_subset": "Putative_Eosinophils",
+      "n_cells": 48737,
+      "Module_A_Reactive": 0.0424,
+      "Module_B_Clonal_TK": 0.0299,
+      "Module_C_BM_Immature": 0.0327,
+      "Net_Neoplastic_Index": -0.011,
+      "Core_Eos_Lineage": 0.2175,
+      "BM_StageI_II_Imm": 0.0187,
+      "BM_StageIV_Mat": 0.1126
+    }
+  ]
+}

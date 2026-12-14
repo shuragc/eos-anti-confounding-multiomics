@@ -1,0 +1,9 @@
+study_id,arm,compartment,platform_type,n_hc,n_disease,n_genes
+GSE122737,reactive,whole_blood,microarray,9,11,20759
+GSE137338,reactive,whole_blood,rnaseq,18,49,29939
+GSE207751,reactive,whole_blood,rnaseq,14,42,43058
+GSE26049,neoplastic,whole_blood,microarray,21,69,21752
+GSE313156,reactive,whole_blood,rnaseq,30,114,42815
+GSE54644,neoplastic,granulocytes,microarray,11,93,12576
+GSE61629,neoplastic,whole_blood,microarray,21,33,21752
+GSE69683,reactive,whole_blood,microarray,87,411,21593

@@ -1,0 +1,5 @@
+matrix_code,matrix_name,n_hc_reactive,n_hc_neoplastic,n_dis_reactive,n_dis_neoplastic,HC_vs_HC_DirectCV_AUROC,DiseaseModel_on_HC_LOCO_AUROC,Disease_Random5Fold_AUROC,Disease_StrictLOCO_AUROC,Leakage_Verdict
+M0,Raw_Merged_log2,158,53,627,195,1.0,0.8739,1.0,0.6821,SEVERE BATCH LEAKAGE
+M1,ComBat_EB,158,53,627,195,1.0,0.0093,0.4207,0.5183,SEVERE BATCH LEAKAGE
+M2,HC_Anchored_Z,158,53,627,195,0.6527,0.347,1.0,0.8796,MODERATE RESIDUAL
+M3,WithinSample_Rank,158,53,627,195,1.0,0.9709,1.0,0.7814,SEVERE BATCH LEAKAGE

@@ -1,0 +1,10 @@
+{
+  "Microarray_to_RNAseq_Blind_n": 652,
+  "Microarray_to_RNAseq_RankElasticNet_AUROC": 0.3868,
+  "Microarray_to_RNAseq_RankXGBoost_AUROC": 0.8572,
+  "Microarray_to_RNAseq_kTSP_AUROC": 0.9069,
+  "All_NonHC_External_n": 750,
+  "All_NonHC_External_RankElasticNet_AUROC": 0.8728,
+  "All_NonHC_External_RankXGBoost_AUROC": 0.9835,
+  "All_NonHC_External_kTSP_AUROC": 0.9911
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+title: "An Anti-Confounding Multi-Omic Framework Decoupling Reactive Eosinophilic Inflammation from Clonal Myeloid Remodeling"
+version: "v1.0.0"
+date-released: 2026-12-14
+license: MIT
+repository-code: "https://github.com/shuragc/eos-anti-confounding-multiomics"
+authors:
+  - family-names: "Guo"
+    given-names: "Chao"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"
+    orcid: "https://orcid.org/0000-0003-3729-4594"
+  - family-names: "Gao"
+    given-names: "Ya-yue"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"
+  - family-names: "Li"
+    given-names: "Zhen-ling"
+    affiliation: "Department of Hematology, China-Japan Friendship Hospital"

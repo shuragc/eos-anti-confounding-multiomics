@@ -1,0 +1,9 @@
+study_id,arm,compartment,Z_Eosinophil,Z_Neutrophil,Z_Platelet_Mk,Z_Erythroid,Z_T_NK_Cell,Z_B_Cell,Z_Monocyte
+GSE122737,reactive,whole_blood,2.823,1.142,-0.305,-0.164,-0.494,-0.162,-0.089
+GSE137338,reactive,whole_blood,1.324,-0.278,0.051,-0.038,0.429,-0.098,-1.274
+GSE207751,reactive,whole_blood,1.027,0.915,-0.153,0.297,0.245,-0.321,0.177
+GSE26049,neoplastic,whole_blood,-0.159,1.641,1.078,1.359,-2.58,-2.467,-0.815
+GSE313156,reactive,whole_blood,1.529,-0.344,-0.075,-0.269,-0.173,0.024,-0.181
+GSE54644,neoplastic,granulocytes,1.738,1.503,0.173,0.96,-1.254,-1.588,1.437
+GSE61629,neoplastic,whole_blood,0.45,1.512,2.221,1.064,-1.932,-1.461,-0.285
+GSE69683,reactive,whole_blood,0.976,0.885,0.246,-0.037,-0.304,-0.756,0.2

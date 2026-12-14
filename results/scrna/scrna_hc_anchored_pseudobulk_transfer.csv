@@ -1,0 +1,35 @@
+study_id,donor_id,clinical_group,arm,n_cells,n_putative_eos,treatment_phase,compartment,prob_Frozen_M2_ElasticNet,prob_Frozen_M2_XGBoost
+GSE249445,"CMML1 WBC, rep1, scRNAseq",CMML_clonal_WBC,neoplastic,3535,240,treatment_naive_CMML,whole_WBC,0.1228,0.1236
+GSE249445,"CMML2 WBC, rep1, scRNAseq",CMML_clonal_WBC,neoplastic,2266,72,treatment_naive_CMML,MNC_granulocyte_depleted,0.0103,0.0114
+GSE249445,"CMML3 WBC, rep1, scRNAseq",CMML_clonal_WBC,neoplastic,1119,174,treatment_naive_CMML,CD14_monocytes_only,0.007,0.0725
+GSE249445,"Pt1 T1 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,1923,181,pre_avapritinib_T1,whole_WBC,0.0464,0.0557
+GSE249445,"Pt1 T2 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,876,29,post_avapritinib_T2,whole_WBC,0.0042,0.0024
+GSE249445,"Pt1 T3 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,1508,54,post_avapritinib_T3,whole_WBC,0.0155,0.0049
+GSE249445,"Pt2 T1 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,2640,177,pre_avapritinib_T1,whole_WBC,0.0474,0.2184
+GSE249445,"Pt2 T2 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,2057,48,post_avapritinib_T2,whole_WBC,0.0643,0.0486
+GSE249445,"Pt2 T3 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,1638,33,post_avapritinib_T3,whole_WBC,0.0268,0.0407
+GSE249445,"Pt3 T1 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,2097,27,pre_avapritinib_T1,whole_WBC,0.0047,0.0101
+GSE249445,"Pt3 T2 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,2869,58,post_avapritinib_T2,whole_WBC,0.0069,0.0008
+GSE249445,"Pt3 T3 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,1825,40,post_avapritinib_T3,whole_WBC,0.0107,0.002
+GSE249445,"Pt4 T1 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,1331,38,pre_avapritinib_T1,whole_WBC,0.4521,0.2728
+GSE249445,"Pt4 T2 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,792,22,post_avapritinib_T2,whole_WBC,0.056,0.0856
+GSE249445,"Pt4 T3 WBC, rep1, scRNAseq",ASM_AHN_KIT_D816V_WBC,neoplastic,1293,20,post_avapritinib_T3,whole_WBC,0.2347,0.1955
+GSE222830,SM Patient 036,Systemic_Mastocytosis_BM,neoplastic,4683,591,baseline_untreated,bone_marrow,0.7268,0.0658
+GSE222830,SM Patient 073,Systemic_Mastocytosis_BM,neoplastic,5238,214,baseline_untreated,bone_marrow,0.4767,0.0326
+GSE222830,SM Patient 089,Systemic_Mastocytosis_BM,neoplastic,5699,1271,baseline_untreated,bone_marrow,0.7803,0.1121
+GSE276583,A01_EOS,moderate_asthma_eos,reactive,2716,1590,baseline_untreated,purified_blood_eos,0.0031,0.0018
+GSE276583,A02_EOS,moderate_asthma_eos,reactive,3199,2823,baseline_untreated,purified_blood_eos,0.0245,0.008
+GSE276583,A03_EOS,moderate_asthma_eos,reactive,9527,8851,baseline_untreated,purified_blood_eos,0.0288,0.0012
+GSE276583,A04_EOS,moderate_asthma_eos,reactive,4703,3674,baseline_untreated,purified_blood_eos,0.0027,0.0015
+GSE276583,A05_EOS,moderate_asthma_eos,reactive,3609,3185,baseline_untreated,purified_blood_eos,0.0103,0.0025
+GSE276583,A06_EOS,moderate_asthma_eos,reactive,4094,3112,baseline_untreated,purified_blood_eos,0.0075,0.001
+GSE276583,B01_EOS,severe_asthma_eos,reactive,1276,390,baseline_untreated,purified_blood_eos,0.0228,0.0049
+GSE276583,B02_EOS,severe_asthma_eos,reactive,5323,4938,baseline_untreated,purified_blood_eos,0.0227,0.0066
+GSE276583,B03_EOS,severe_asthma_eos,reactive,1220,1089,baseline_untreated,purified_blood_eos,0.0017,0.0021
+GSE276583,B05_EOS,severe_asthma_eos,reactive,4853,2999,baseline_untreated,purified_blood_eos,0.0018,0.0012
+GSE256088,Peripheral blood_EoE_001,EoE_tissue_eos,reactive,3018,329,baseline_untreated,EoE_blood_eos,0.0303,0.0353
+GSE256088,Peripheral blood_EoE_002,EoE_tissue_eos,reactive,4288,328,baseline_untreated,EoE_blood_eos,0.0038,0.0013
+GSE256088,Peripheral blood_EoE_003,EoE_tissue_eos,reactive,1426,55,baseline_untreated,EoE_blood_eos,0.0049,0.0052
+E-MTAB-14010,FJD-15-11-22-WTA-Asmatico,asthma_eos,reactive,2692,2573,baseline_untreated,purified_blood_eos,0.0015,0.0014
+E-MTAB-14010,FJD-19-06-22-WTA-Asmatico,asthma_eos,reactive,13032,11434,baseline_untreated,purified_blood_eos,0.0107,0.0016
+E-MTAB-14010,FJD-30-01-23-WTA-Asmatico,asthma_eos,reactive,4754,4422,baseline_untreated,purified_blood_eos,0.0082,0.0029

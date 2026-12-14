@@ -1,0 +1,493 @@
+# Cohort Manifest for Reactive (HE_R) vs Neoplastic (HE_N) Eosinophilia Study
+# Dual-Track Bulk ML + Single-Cell Validation Architecture
+
+project:
+  name: "2026-21 EOS reactive vs neoplastic"
+  hgnc_reference: "GRCh38"
+
+track1_bulk:
+  # --- Reactive Eosinophilia (Whole Blood / Peripheral Compartments) ---
+  - id: GSE69683
+    arm: reactive
+    etiology: severe_eosinophilic_asthma_UBIOPRED
+    compartment: whole_blood
+    platform_type: microarray
+    gpl: GPL13158
+    has_matched_hc: true
+    download_mode: series_matrix
+    role: discovery_and_loco
+    notes: "n=498 adult U-BIOPRED whole blood (severe/moderate asthma + non-asthma HC)"
+
+  - id: GSE123750
+    arm: reactive
+    etiology: pediatric_asthma_UBIOPRED
+    compartment: whole_blood
+    platform_type: microarray
+    gpl: GPL13158
+    has_matched_hc: false
+    download_mode: series_matrix
+    role: external_validation
+    notes: "n=216 pediatric U-BIOPRED whole blood (severe/moderate school-age asthma & preschool wheeze)"
+
+  - id: GSE207751
+    arm: reactive
+    etiology: asthma_IMSA
+    compartment: whole_blood
+    platform_type: rnaseq
+    gpl: GPL18573
+    has_matched_hc: true
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE207751_whole_blood_counts.csv.gz
+      - GSE207751_whole_blood_metadata.csv.gz
+    role: cross_platform_validation
+    notes: "n=56 whole blood RNA-seq (healthy, moderate, severe asthma)"
+
+  - id: GSE148725
+    arm: reactive
+    etiology: severe_eosinophilic_asthma_benralizumab
+    compartment: whole_blood
+    platform_type: rnaseq
+    gpl: GPL18573
+    has_matched_hc: false
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE148725_processed_data_file_in_Fasenra_project_MM.xlsx
+    role: causal_eos_depletion_anchor
+    notes: "n=82 (41 paired pre/post anti-IL5Ra benralizumab); defines blood eosinophil-depletion signature"
+
+  - id: GSE334345
+    arm: reactive
+    etiology: severe_eosinophilic_asthma_mepolizumab
+    compartment: whole_blood
+    platform_type: rnaseq
+    gpl: GPL24676
+    has_matched_hc: false
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE334345_merged_gene_count.tsv.gz
+    role: causal_eos_depletion_anchor
+    notes: "n=54 severe eosinophilic asthma pre/post anti-IL5 mepolizumab"
+
+  - id: GSE313156
+    arm: reactive
+    etiology: parasitic_schistosoma_mansoni
+    compartment: whole_blood
+    platform_type: rnaseq
+    gpl: GPL24676
+    has_matched_hc: true
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE313156_raw.counts.tsv.gz
+    role: discovery_and_loco
+    notes: "n=144 controlled human Schistosoma mansoni longitudinal infection (baseline=HC, week 4-8=acute eosinophilic phase)"
+
+  - id: GSE137338
+    arm: reactive
+    etiology: parasitic_helminth_orang_asli
+    compartment: whole_blood
+    platform_type: rnaseq
+    gpl: GPL20301
+    has_matched_hc: true
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE137338_orang_asli_norm_counts.txt.gz
+    role: cross_platform_validation
+    notes: "n=111 human helminth infection pre/post albendazole + controls"
+
+  - id: GSE122737
+    arm: reactive
+    etiology: parasitic_hookworm
+    compartment: whole_blood
+    platform_type: microarray
+    gpl: GPL10558
+    has_matched_hc: true
+    download_mode: series_matrix
+    role: discovery_and_loco
+    notes: "n=31 human hookworm infection pre/post treatment vs uninfected controls"
+
+  - id: GSE325135
+    arm: reactive
+    etiology: vasculitis_AAV_LVV
+    compartment: whole_blood
+    platform_type: rnaseq
+    gpl: GPL24676
+    has_matched_hc: true
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE325135_AAV_LVV_HC_raw_counts_16.03.2026.txt.gz
+    role: cross_platform_validation
+    notes: "n=33 ANCA-associated & large vessel vasculitis vs HC whole blood RNA-seq"
+
+  - id: GSE160369
+    arm: reactive
+    etiology: drug_DRESS
+    compartment: pbmc
+    platform_type: rnaseq
+    gpl: GPL20301
+    has_matched_hc: true
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE160369_gene_expression_matrix_cpm.csv.gz
+    role: auxiliary_reactive_validation
+    notes: "n=10 antibiotic-DRESS culprit drug stimulated vs media control PBMCs"
+
+  # --- Neoplastic Myeloid / Clonal Cohorts (Whole Blood / Granulocytes / M4Eo) ---
+  - id: GSE26049
+    arm: neoplastic
+    etiology: MPN_ET_PV_PMF
+    compartment: whole_blood
+    platform_type: microarray
+    gpl: GPL570
+    has_matched_hc: true
+    download_mode: series_matrix
+    role: discovery_and_loco
+    notes: "n=181 ET/PV/PMF vs healthy control whole blood"
+
+  - id: GSE61629
+    arm: neoplastic
+    etiology: MPN_untreated_ET_PV_PMF
+    compartment: whole_blood
+    platform_type: microarray
+    gpl: GPL570
+    has_matched_hc: true
+    download_mode: series_matrix
+    role: discovery_and_loco
+    notes: "n=54 untreated ET/PV/PMF whole blood + matched healthy controls"
+
+  - id: GSE54644
+    arm: neoplastic
+    etiology: MPN_JAK2_CALR_granulocytes
+    compartment: granulocytes
+    platform_type: microarray
+    gpl: GPL4685
+    has_matched_hc: true
+    download_mode: series_matrix
+    role: discovery_and_loco
+    notes: "n=104 purified peripheral granulocytes from MPN patients vs controls"
+
+  - id: GSE159514
+    arm: neoplastic
+    etiology: MF_granulocytes
+    compartment: granulocytes
+    platform_type: microarray
+    gpl: GPL13667
+    has_matched_hc: false
+    download_mode: series_matrix
+    role: external_validation
+    notes: "n=114 purified granulocytes from primary/secondary myelofibrosis"
+
+  - id: GSE300470
+    arm: neoplastic
+    etiology: MF_PB_MNC
+    compartment: pb_mnc
+    platform_type: rnaseq
+    gpl: GPL24676
+    has_matched_hc: false
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE300470_raw_counts_PMc1_358.txt.gz
+    role: cross_platform_validation
+    notes: "n=358 myelofibrosis PB-MNC RNA-seq"
+
+  - id: GSE254098
+    arm: neoplastic
+    etiology: AML_inv16_M4Eo
+    compartment: bm_pb_leukemia
+    platform_type: rnaseq
+    gpl: GPL24676
+    has_matched_hc: false
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE254098_normalised_counts.xlsx
+    role: cross_platform_validation
+    notes: "n=13 inv(16) AML (AML-M4Eo, abnormal eosinophilic lineage)"
+
+  - id: GSE13159
+    arm: neoplastic
+    etiology: MILE_inv16_CML_MDS
+    compartment: bm_pb_leukemia
+    platform_type: microarray
+    gpl: GPL570
+    has_matched_hc: true
+    download_mode: series_matrix
+    role: cross_lineage_reference
+    notes: "n=2096 MILE study (subset inv(16) AML-M4Eo, CML, MDS, and non-leukemia/healthy BM controls)"
+
+track2_eos_intrinsic:
+  # --- Normal BM Maturation & Purified Human Eosinophil Programs ---
+  - id: GSE229822
+    arm: reference_bm_maturation
+    etiology: healthy_bm_4stages
+    compartment: bm_eosinophil_stages_I_IV
+    platform_type: rnaseq
+    gpl: GPL24676
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE229822_RAW.tar
+    role: maturation_axis_anchor
+    notes: "n=12 FACS-sorted healthy human BM eosinophil maturation Stages I-IV"
+
+  - id: GSE65239
+    arm: reactive_purified_eos
+    etiology: multi_etiology_HE_R
+    compartment: purified_blood_eosinophils
+    platform_type: microarray
+    gpl: GPL13607
+    download_mode: series_matrix
+    role: reactive_intrinsic_core
+    notes: "n=17 FACS blood eosinophils: asthma(4), dermatoses(3), parasitosis(3), ABPA(4), HC(3)"
+
+  - id: GSE111789
+    arm: he_us_purified_eos
+    etiology: HE_US_prednisone
+    compartment: purified_blood_eosinophils
+    platform_type: rnaseq
+    gpl: GPL11154
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE111789_RawReadCounts.txt.gz
+    role: grey_zone_clinical_test
+    notes: "n=12 purified blood eosinophils from 3 HE_US patients at 0, 0.5, 1, 2h post-prednisone"
+
+  - id: GSE243490
+    arm: reactive_purified_eos
+    etiology: E0_E1_E2_polarization
+    compartment: purified_blood_eosinophils
+    platform_type: rnaseq
+    gpl: GPL20301
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE243490_human_EOS.csv.gz
+    role: polarization_axis_anchor
+    notes: "n=9 human blood eosinophils polarized to E0 (IL5), E1 (IFNg+TNFa), E2 (IL4+IL5+GMCSF+IL33)"
+
+  - id: GSE128027
+    arm: reactive_purified_eos
+    etiology: IL3_IL5_GMCSF
+    compartment: purified_blood_eosinophils
+    platform_type: rnaseq
+    gpl: GPL16791
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE128027_Nelson_raw_counts.txt.gz
+    role: cytokine_axis_anchor
+    notes: "n=28 (7 donors x 4: unstimulated, IL-3, IL-5, GM-CSF)"
+
+  - id: GSE237284
+    arm: reactive_purified_eos
+    etiology: asthma_vs_COPD
+    compartment: purified_blood_eosinophils
+    platform_type: rnaseq
+    gpl: GPL24676
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE237284_sample_wise_gene_read_counts.tsv.gz
+    role: reactive_intrinsic_validation
+    notes: "n=9 peripheral blood eosinophils in COPD vs asthma"
+
+  - id: GSE230058
+    arm: reactive_purified_eos
+    etiology: tumor_associated_CRC_IL3
+    compartment: purified_blood_eosinophils
+    platform_type: rnaseq
+    gpl: GPL16791
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE230058_normalized_counts_Clean.csv.gz
+    role: reactive_tumor_microenv
+    notes: "n=53 human eosinophils exposed to CRC cells / IL-3"
+
+  - id: GSE282860
+    arm: reactive_purified_eos
+    etiology: anti_IL33_IL4Ra_eos
+    compartment: purified_blood_eosinophils
+    platform_type: rnaseq
+    gpl: GPL24676
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE282860_counts_eos.txt.gz
+    role: cytokine_axis_anchor
+    notes: "n=63 human eosinophil & mast cell transcriptome under anti-IL-33 (itepekimab) & anti-IL-4Ra (dupilumab)"
+
+  - id: GSE15811
+    arm: neoplastic_driver_model
+    etiology: MLN_FGFR1_CD34
+    compartment: primary_cd34_transduced
+    platform_type: microarray
+    gpl: GPL570
+    download_mode: series_matrix
+    role: clonal_tk_prior_anchor
+    notes: "n=12 human cord blood CD34+ expressing ZMYM2::FGFR1, BCR::FGFR1, BCR::ABL1 vs MIG"
+
+  - id: GSE15237
+    arm: neoplastic_driver_model
+    etiology: EOL1_FIP1L1_PDGFRA_imatinib
+    compartment: cell_line_EOL1
+    platform_type: microarray
+    gpl: GPL570
+    download_mode: series_matrix
+    role: clonal_tk_prior_anchor
+    notes: "n=2 FIP1L1::PDGFRA+ EOL-1 +/- imatinib 4h"
+
+  - id: GSE287704
+    arm: neoplastic_driver_model
+    etiology: EOL1_JUN_ATF3_KO
+    compartment: cell_line_EOL1
+    platform_type: rnaseq
+    gpl: GPL24676
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE287704_RAW.tar
+    role: clonal_tk_prior_anchor
+    notes: "n=6 FIP1L1::PDGFRA+ EOL-1 JUN / JUN+ATF3 knockout RNA-seq"
+
+  - id: GSE56332
+    arm: neoplastic_driver_model
+    etiology: GATA1s_eos_precursor
+    compartment: primary_eos_precursors
+    platform_type: microarray
+    gpl: GPL6480
+    download_mode: series_matrix
+    role: clonal_precursor_prior
+    notes: "n=9 GATA1s-driven eosinophil precursor hyperproliferation"
+
+  - id: GSE12079
+    arm: reactive_lhes_driver
+    etiology: L_HES_CD3neg_CD4pos_Tcells
+    compartment: purified_t_cells
+    platform_type: microarray
+    gpl: GPL570
+    download_mode: series_matrix
+    role: lhes_upstream_driver
+    notes: "n=24 L-HES aberrant CD3-CD4+ T cells vs controls"
+
+track3_scrna:
+  - id: GSE256088
+    arm: reactive
+    etiology: EoE_blood_and_esophagus_eosinophils
+    platform: Seq-Well_Hive_CLX
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE256088_RAW.tar
+    priority: 1
+    notes: "n=6; 586 purified human blood & esophageal eosinophils"
+
+  - id: GSE276583
+    arm: reactive
+    etiology: asthma_vs_healthy_blood_eosinophils
+    platform: scRNAseq_optimized
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE276583_RAW.tar
+    priority: 1
+    notes: "n=17; healthy MNC & blood eosinophils vs moderate/severe asthma eosinophils"
+
+  - id: GSE299751
+    arm: reactive
+    etiology: childhood_asthma_high_low_eos
+    platform: 10x_Genomics_Flex
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE299751_RAW.tar
+    priority: 1
+    notes: "n=6; nasal lavage eosinophils & airway immune cells via 10x Flex"
+
+  - id: GSE222830
+    arm: neoplastic
+    etiology: systemic_mastocytosis_BM
+    platform: 10x_scRNAseq
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE222830_RAW.tar
+    priority: 1
+    notes: "n=3; human Systemic Mastocytosis bone marrow scRNA-seq (10x RAW.tar = 31.6MB)"
+
+  - id: GSE249445
+    arm: neoplastic
+    etiology: ASM_AHN_and_CMML_WBC
+    platform: 10x_3prime
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE249445_RAW.tar
+    priority: 1
+    notes: "n=18; 4 ASM-AHN (KIT D816V), 3 CMML, 3 healthy donor WBCs"
+
+  - id: GSE137864
+    arm: reference_bm
+    etiology: healthy_adult_BM_HSPC
+    platform: 10x_scRNAseq
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE137864_barcodes.tsv.gz
+      - GSE137864_genes.tsv.gz
+      - GSE137864_matrix.mtx.gz
+    priority: 2
+    notes: "n=3 healthy adult bone marrow HSPC reference"
+
+  - id: GSE303872
+    arm: reactive
+    etiology: cardiac_DRESS
+    platform: 10x_scRNAseq
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE303872_RAW.tar
+    priority: 2
+    notes: "n=2; cardiac DRESS flare vs 7-week post-treatment PBMCs"
+
+  - id: GSE314040
+    arm: reactive
+    etiology: DRESS_BD_Rhapsody
+    platform: BD_Rhapsody
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE314040_RAW.tar
+    priority: 1
+    notes: "n=4; DRESS whole blood, PBMC, and blister fluid BD Rhapsody scRNA-seq"
+
+  - id: GSE120221
+    arm: reference_bm
+    etiology: healthy_adult_BM_atlas
+    platform: 10x_scRNAseq
+    download_mode: series_matrix_and_suppl
+    suppl_files:
+      - GSE120221_RAW.tar
+    priority: 2
+    notes: "n=25; healthy adult human bone marrow scRNA-seq reference (used by PRJCA055127)"
+
+  - id: E-MTAB-14010
+    arm: reactive
+    etiology: asthma_vs_healthy_blood_eosinophils
+    platform: BD_Rhapsody
+    source: arrayexpress
+    priority: 1
+    notes: "n=6 (3 healthy + 3 asthma) BD Rhapsody purified blood eosinophils (BioStudies FTP)"
+
+reserved_controlled_or_inhouse:
+  - id: PRJCA055127
+    status: pending_application
+    repository: CNCB_GSA_HRA
+    modality: scRNA-seq
+    expected_path: data/raw/custom_or_controlled/PRJCA055127/
+    notes: "2026 J Hematol Oncol (Wu et al.) HES/CEL BM+PB scRNA-seq (Imm-Eos & Mat-Eos)"
+
+  - id: PRJNA1259076
+    status: pending_application
+    repository: NCBI_dbGaP
+    modality: multimodal_scRNA_CITE_TCR
+    expected_path: data/raw/custom_or_controlled/PRJNA1259076/
+    notes: "2025 JCI (Choi et al.) L-HES vs I-HES PBMCs"
+
+  - id: INHOUSE_BULK
+    status: placeholder
+    repository: local_clinical_center
+    modality: bulk_rnaseq
+    expected_path: data/raw/custom_or_controlled/inhouse_bulk/
+    notes: "Drop expression_counts.csv (genes x samples) + sample_metadata.csv here"
+
+  - id: INHOUSE_SCRNA
+    status: placeholder
+    repository: local_clinical_center
+    modality: scRNA-seq
+    expected_path: data/raw/custom_or_controlled/inhouse_scrna/
+    notes: "Drop AnnData .h5ad file with obs['sample_id'] and obs['group'] (reactive/neoplastic/healthy)"

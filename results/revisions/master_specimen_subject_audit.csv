@@ -1,0 +1,20 @@
+study_id,validation_role,arm,verified_compartment,platform_norm,n_unique_disease,n_unique_independent_hc,n_unique_baseline_subjects,hc_classification,forensic_audit_note
+GSE69683,Discovery_Microarray,reactive,whole_blood,microarray,411,87,498,Independent_WB_HC,Unique baseline U-BIOPRED subjects
+GSE122737,Discovery_Microarray,reactive,whole_blood,microarray,11,9,20,Independent_WB_HC,20 unique baseline subjects (+11 post-tx excluded from discovery); has lab eosinophil counts
+GSE26049,Discovery_Microarray,neoplastic,whole_blood,microarray,69,21,90,Shared_Danish_WB_HC,Shares 21/21 Danish HCs with GSE61629; merged into Center_Denmark_MPN_WB
+GSE61629,Discovery_Microarray,neoplastic,whole_blood,microarray,33,0,33,Shared_Danish_WB_HC,33 unique MPN patients; 21 HCs deduplicated against GSE26049
+GSE54644,Discovery_Microarray,neoplastic,granulocytes,microarray,93,11,104,Independent_Gran_HC,Purified peripheral blood neutrophils/granulocytes
+GSE123750,External_Microarray_WB,reactive,whole_blood,microarray,216,0,216,None,100% unseen external pediatric asthma whole blood
+GSE159514,External_Microarray_Gran,neoplastic,granulocytes,microarray,114,0,114,None,100% unseen external MF granulocytes (same compartment as GSE54644)
+GSE13159,External_MILE_Atlas,neoplastic_and_lymphoid,bm_pb_leukemia,microarray,2022,74,2096,Independent_BM_HC,18 WHO classes anchored strictly within MILE to 74 healthy BM
+GSE300470,External_RNAseq_PBMC,neoplastic,pb_mnc,rnaseq_log2cpm,358,0,358,None,100% unseen MF PB-MNC (mononuclear cells); primary Same-Compartment PBMC neoplastic arm
+GSE207751,External_RNAseq_PBMC,reactive,pbmc,rnaseq_log2cpm,42,14,56,Independent_PBMC_HC,CORRECTED whole_blood->pbmc; removed from discovery -> 100% zero-leakage Same-Compartment PBMC
+GSE334345,External_RNAseq_PBMC,reactive,pbmc,rnaseq_log2cpm,14,0,14,None,CORRECTED whole_blood->pbmc (14 unique baseline subjects; 38 post-mepolizumab excluded from baseline)
+GSE160369,StressTest_ExVivo_PBMC,reactive_exvivo,pbmc,rnaseq_log2p1,5,0,5,Autologous_Media_NOT_HC,"CORRECTED: 5 media ctrls are autologous DRESS patient PBMCs, NOT healthy donors"
+GSE313156,External_RNAseq_WB,reactive,whole_blood,rnaseq_log2cpm,30,0,30,Paired_PreChallenge_W0_n30,CORRECTED: 144 visits from 30 volunteers (30 W0 paired pre-challenge + 114 follow-ups); dedup n=30 + cluster CI
+GSE137338,External_RNAseq_WB,reactive,whole_blood,rnaseq_log2p1,49,18,67,Independent_WB_HC,Removed from discovery -> 100% zero-leakage; 67 unique baseline subjects (+42 post-tx)
+GSE325135,External_RNAseq_WB,reactive,whole_blood,rnaseq_log2cpm,22,11,33,Independent_WB_HC,"33 unique donors (10 GCA, 6 MPA, 4 GPA, 2 EGPA + 11 independent WB HCs)"
+GSE254098,External_RNAseq_Blast,neoplastic,primary_aml_blasts,rnaseq_log2p1,7,0,7,None,inv(16) AML-M4Eo primary diagnostic leukemic blasts
+GSE148725,Quarantined_Truncated,reactive,whole_blood,rnaseq_1246g,41,0,41,None,"Quarantined (<70% gene coverage: 1,246 genes)"
+GSE115823,External_CBC_Benchmark_WB,reactive,whole_blood,rnaseq_log2cpm,111,0,111,None,NEW real-CBC benchmark: 511 WB visits from 111 unique pediatric asthma subjects with 8 measured clinical lab CBC indices
+GSE107572,External_FACS_PBMC_HC,healthy_pbmc,pbmc_pmn_mix,rnaseq_log2cpm,0,9,9,Independent_PBMC_HC,NEW external healthy PBMC/PMN mixture neg ctrl (n=9) & 8-subset FACS benchmark

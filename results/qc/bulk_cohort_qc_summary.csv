@@ -1,0 +1,31 @@
+track,id,arm,etiology,compartment,platform_type,n_samples_expr,n_meta,aligned_1to1,n_hc,group_breakdown,n_genes_raw,n_hgnc_genes,missing_rate,median_log2_expr,norm_transform,status
+track1_bulk,GSE69683,reactive,severe_eosinophilic_asthma_UBIOPRED,whole_blood,microarray,498.0,498,True,87.0,"{""reactive"": 411, ""healthy"": 87}",54715.0,21593.0,0.0,5.37,already_log_array,OK
+track1_bulk,GSE123750,reactive,pediatric_asthma_UBIOPRED,whole_blood,microarray,216.0,216,True,0.0,"{""reactive"": 216}",54613.0,21593.0,0.0,5.74,already_log_array,OK
+track1_bulk,GSE207751,reactive,asthma_IMSA,pbmc,rnaseq,56.0,56,True,14.0,"{""reactive"": 42, ""healthy"": 14}",65988.0,43058.0,0.0,0.045,raw_counts->log2CPM,OK
+track1_bulk,GSE148725,reactive,severe_eosinophilic_asthma_benralizumab,whole_blood,rnaseq,82.0,82,True,0.0,"{""reactive_pre_benralizumab"": 41, ""reactive_post_benralizumab"": 41}",1246.0,1246.0,0.0,3.522,linear_norm->log2p1,OK
+track1_bulk,GSE334345,reactive,severe_eosinophilic_asthma_mepolizumab,pbmc,rnaseq,52.0,52,True,0.0,"{""reactive_post_mepolizumab"": 38, ""reactive_pre_mepolizumab"": 14}",64253.0,58670.0,0.0,0.0,raw_counts->log2CPM,OK
+track1_bulk,GSE313156,reactive,parasitic_schistosoma_mansoni,whole_blood,rnaseq,144.0,144,True,30.0,"{""reactive"": 114, ""healthy"": 30}",42815.0,42815.0,0.0,0.098,raw_counts->log2CPM,OK
+track1_bulk,GSE137338,reactive,parasitic_helminth_orang_asli,whole_blood,rnaseq,109.0,109,True,18.0,"{""reactive"": 49, ""reactive_post_tx"": 42, ""healthy"": 18}",38176.0,29939.0,0.0,2.31,linear_norm->log2p1,OK
+track1_bulk,GSE122737,reactive,parasitic_hookworm,whole_blood,microarray,31.0,31,True,9.0,"{""reactive_post_tx"": 11, ""reactive"": 11, ""healthy"": 9}",47323.0,20759.0,0.0,5.104,already_log_array,OK
+track1_bulk,GSE325135,reactive,vasculitis_AAV_LVV,whole_blood,rnaseq,33.0,33,True,11.0,"{""reactive"": 22, ""healthy"": 11}",63241.0,44606.0,0.0,0.0,raw_counts->log2CPM,OK
+track1_bulk,GSE160369,reactive,drug_DRESS,pbmc,rnaseq,10.0,10,True,0.0,"{""autologous_media_ctrl"": 5, ""reactive_drug_stim"": 5}",11545.0,11541.0,0.0,4.803,linear_norm->log2p1,OK
+track1_bulk,GSE61629,neoplastic,MPN_untreated_ET_PV_PMF,whole_blood,microarray,54.0,54,True,21.0,"{""neoplastic"": 33, ""healthy"": 21}",54675.0,21752.0,0.0,6.97,already_log_array,OK
+track1_bulk,GSE159514,neoplastic,MF_granulocytes,granulocytes,microarray,114.0,114,True,0.0,"{""neoplastic"": 114}",49386.0,19440.0,0.0,4.153,already_log_array,OK
+track1_bulk,GSE300470,neoplastic,MF_PB_MNC,pb_mnc,rnaseq,358.0,358,True,0.0,"{""neoplastic"": 358}",56609.0,56603.0,0.0,0.0,raw_counts->log2CPM,OK
+track1_bulk,GSE254098,neoplastic,AML_inv16_M4Eo,bm_pb_leukemia,rnaseq,7.0,7,True,0.0,"{""neoplastic"": 7}",30748.0,24850.0,0.0,3.127,linear_norm->log2p1,OK
+track2_eos_intrinsic,GSE229822,reference_bm_maturation,healthy_bm_4stages,bm_eosinophil_stages_I_IV,rnaseq,12.0,12,True,12.0,"{""Stage_I"": 3, ""Stage_II"": 3, ""Stage_III"": 3, ""Stage_IV"": 3}",27973.0,27972.0,0.0,0.162,raw_counts->log2CPM,OK
+track2_eos_intrinsic,GSE65239,reactive_purified_eos,multi_etiology_HE_R,purified_blood_eosinophils,microarray,17.0,17,True,3.0,"{""reactive_purified_eos"": 14, ""healthy"": 3}",62976.0,23138.0,0.0,0.091,already_log_array,OK
+track2_eos_intrinsic,GSE111789,he_us_purified_eos,HE_US_prednisone,purified_blood_eosinophils,rnaseq,12.0,12,True,0.0,"{""he_us_post_prednisone"": 9, ""he_us_baseline"": 3}",58764.0,58760.0,0.0,0.0,raw_counts->log2CPM,OK
+track2_eos_intrinsic,GSE243490,reactive_purified_eos,E0_E1_E2_polarization,purified_blood_eosinophils,rnaseq,9.0,9,True,3.0,"{""eos_E0_IL5"": 3, ""eos_E1_IFNg_TNFa"": 3, ""eos_E2_IL4_IL33"": 3}",57500.0,42764.0,0.0,0.417,raw_counts->log2CPM,OK
+track2_eos_intrinsic,GSE128027,reactive_purified_eos,IL3_IL5_GMCSF,purified_blood_eosinophils,rnaseq,28.0,28,True,7.0,"{""eos_gmcsf"": 7, ""eos_il3"": 7, ""eos_il5"": 7, ""eos_unstim"": 7}",63925.0,63874.0,0.0,0.0,raw_counts->log2CPM,OK
+track2_eos_intrinsic,GSE237284,reactive_purified_eos,asthma_vs_COPD,purified_blood_eosinophils,rnaseq,9.0,9,True,0.0,"{""eos_asthma"": 5, ""eos_copd"": 4}",12454.0,11714.0,0.0,4.531,raw_counts->log2CPM,OK
+track2_eos_intrinsic,GSE230058,reactive_purified_eos,tumor_associated_CRC_IL3,purified_blood_eosinophils,rnaseq,53.0,53,True,6.0,"{""eos_CRC_TATE"": 47, ""eos_ctrl_or_IL3"": 6}",58676.0,57124.0,0.0,0.0,linear_norm->log2p1,OK
+track2_eos_intrinsic,GSE282860,reactive_purified_eos,anti_IL33_IL4Ra_eos,purified_blood_eosinophils,rnaseq,24.0,24,True,6.0,"{""eos_no_cytokine"": 6, ""eos_il4"": 6, ""eos_il13"": 6, ""eos_il33"": 6}",30373.0,30101.0,0.0,3.199,linear_norm->log2p1,OK
+track2_eos_intrinsic,GSE15811,neoplastic_driver_model,MLN_FGFR1_CD34,primary_cd34_transduced,microarray,12.0,12,True,3.0,"{""neoplastic_fgfr1_cd34"": 9, ""healthy_cd34_ctrl"": 3}",54675.0,21752.0,0.0,5.663,already_log_array,OK
+track2_eos_intrinsic,GSE15237,neoplastic_driver_model,EOL1_FIP1L1_PDGFRA_imatinib,cell_line_EOL1,microarray,2.0,2,True,0.0,"{""eol1_imatinib"": 1, ""eol1_untreated"": 1}",54675.0,21752.0,0.0,4.863,linear_array->log2p1,OK
+track2_eos_intrinsic,GSE56332,neoplastic_driver_model,GATA1s_eos_precursor,primary_eos_precursors,microarray,9.0,9,True,4.0,"{""healthy_ctrl"": 4, ""neoplastic_gata1s"": 3, ""wt_gata1"": 2}",41093.0,19550.0,0.0,7.645,already_log_array,OK
+track2_eos_intrinsic,GSE12079,reactive_lhes_driver,L_HES_CD3neg_CD4pos_Tcells,purified_t_cells,microarray,24.0,24,True,4.0,"{""l_hes_tcell"": 20, ""healthy_tcell"": 4}",54675.0,21752.0,0.0,4.999,linear_array->log2p1,OK
+track1_bulk,GSE26049,neoplastic,MPN_ET_PV_PMF,whole_blood,microarray,90.0,90,True,21.0,"{""neoplastic"": 69, ""healthy"": 21}",54675.0,21752.0,0.0,6.909,already_log_array,OK
+track1_bulk,GSE54644,neoplastic,MPN_JAK2_CALR_granulocytes,granulocytes,microarray,104.0,104,True,11.0,"{""neoplastic"": 93, ""healthy"": 11}",22944.0,12576.0,0.0,5.491,linear_array->log2p1+quantile_norm,OK
+track1_bulk,GSE13159,neoplastic,MILE_inv16_CML_MDS,bm_pb_leukemia,microarray,2096.0,2096,True,74.0,"{""other_hematologic"": 1198, ""neoplastic"": 824, ""healthy"": 74}",54675.0,21752.0,0.0,0.318,already_log_array,OK
+track2_eos_intrinsic,GSE287704,neoplastic_driver_model,EOL1_JUN_ATF3_KO,cell_line_EOL1,rnaseq,6.0,6,True,0.0,"{""eol1_tf_ko"": 6}",177456.0,13016.0,0.0,3.694,linear_norm->log2p1,OK

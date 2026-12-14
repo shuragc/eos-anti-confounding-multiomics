@@ -1,0 +1,320 @@
+cohort,sample_id,title,group,subtype,prob_RankENet,prob_kTSP
+GSE111789_HE_US,GSM3039712,Patient_1_Baseline,he_us_baseline,baseline,0.62,0.3736
+GSE111789_HE_US,GSM3039713,Patient_1_30minutes,he_us_post_prednisone,30minutes,0.9442,0.3736
+GSE111789_HE_US,GSM3039714,Patient_1_60minutes,he_us_post_prednisone,60minutes,0.5303,0.3736
+GSE111789_HE_US,GSM3039715,Patient_1_120minutes,he_us_post_prednisone,120minutes,0.6756,0.3736
+GSE111789_HE_US,GSM3039716,Patient_2_Baseline,he_us_baseline,baseline,0.9765,0.3736
+GSE111789_HE_US,GSM3039717,Patient_2_30minutes,he_us_post_prednisone,30minutes,0.6346,0.3736
+GSE111789_HE_US,GSM3039718,Patient_2_60minutes,he_us_post_prednisone,60minutes,0.6055,0.3736
+GSE111789_HE_US,GSM3039719,Patient_2_120minutes,he_us_post_prednisone,120minutes,0.6357,0.3736
+GSE111789_HE_US,GSM3039720,Patient_3_Baseline,he_us_baseline,baseline,0.7215,0.2786
+GSE111789_HE_US,GSM3039721,Patient_3_30minutes,he_us_post_prednisone,30minutes,0.7115,0.3736
+GSE111789_HE_US,GSM3039722,Patient_3_60minutes,he_us_post_prednisone,60minutes,0.7344,0.3736
+GSE111789_HE_US,GSM3039723,Patient_3_120minutes,he_us_post_prednisone,120minutes,0.4812,0.3736
+GSE148725,GSM4477655,1_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477656,2_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0002,0.1738
+GSE148725,GSM4477657,3_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477658,4_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0,0.1738
+GSE148725,GSM4477659,5_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477660,6_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477661,7_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0,0.1738
+GSE148725,GSM4477662,8_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0,0.1738
+GSE148725,GSM4477663,9_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0002,0.1738
+GSE148725,GSM4477664,10_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477665,11_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477666,12_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477667,13_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477668,14_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477669,15_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477670,16_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477671,17_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477672,18_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477673,19_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477674,20_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477675,21_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477676,22_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477677,23_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477678,24_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0002,0.1738
+GSE148725,GSM4477679,25_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0,0.1738
+GSE148725,GSM4477680,26_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477681,27_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477709,28_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0002,0.1738
+GSE148725,GSM4477710,29_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0003,0.1738
+GSE148725,GSM4477711,30_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477712,31_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477713,32_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477714,33_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477715,34_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477716,35_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477717,36_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477718,37_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0003,0.1738
+GSE148725,GSM4477719,38_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477720,39_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477721,40_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.0891
+GSE148725,GSM4477722,41_0M,reactive_pre_benralizumab,pre_benralizumab_0m,0.0001,0.1738
+GSE148725,GSM4477682,1_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477683,2_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477684,3_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477685,4_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477686,5_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477687,6_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477688,7_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477689,8_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477690,9_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0002,0.1738
+GSE148725,GSM4477691,10_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477692,11_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477693,12_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477694,13_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477695,14_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477696,15_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477697,16_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477698,17_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0002,0.1738
+GSE148725,GSM4477699,18_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477700,19_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477701,20_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477702,21_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477703,22_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0002,0.1738
+GSE148725,GSM4477704,23_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477705,24_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0002,0.1738
+GSE148725,GSM4477706,25_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477707,26_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477708,27_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477723,28_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477724,29_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0002,0.1738
+GSE148725,GSM4477725,30_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477726,31_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477727,32_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477728,33_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477729,34_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477730,35_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477731,36_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477732,37_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477733,38_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477734,39_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477735,40_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE148725,GSM4477736,41_4M,reactive_post_benralizumab,post_benralizumab_4m,0.0001,0.1738
+GSE334345,GSM9785738,010_Baseline,reactive_pre_mepolizumab,baseline,0.9417,0.0729
+GSE334345,GSM9785739,010_Week_4,reactive_post_mepolizumab,week_4_mepo,0.9337,0.1665
+GSE334345,GSM9785740,010_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9688,0.0729
+GSE334345,GSM9785741,007_Baseline,reactive_pre_mepolizumab,baseline,0.9875,0.2557
+GSE334345,GSM9785742,007_Week_12,reactive_post_mepolizumab,week_12_mepo,0.983,0.2492
+GSE334345,GSM9785743,007_Week_4,reactive_post_mepolizumab,week_4_mepo,0.9898,0.3428
+GSE334345,GSM9785744,007_Week_8,reactive_post_mepolizumab,week_4_mepo,0.9845,0.2492
+GSE334345,GSM9785745,008_Baseline,reactive_pre_mepolizumab,baseline,0.9815,0.4275
+GSE334345,GSM9785746,008_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9792,0.2467
+GSE334345,GSM9785747,008_Week_4,reactive_post_mepolizumab,week_4_mepo,0.9752,0.3339
+GSE334345,GSM9785748,008_Week_8,reactive_post_mepolizumab,week_4_mepo,0.975,0.235
+GSE334345,GSM9785749,009_Baseline,reactive_pre_mepolizumab,baseline,0.9666,0.1665
+GSE334345,GSM9785750,009_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9366,0.0729
+GSE334345,GSM9785751,009_Week_4,reactive_post_mepolizumab,week_4_mepo,0.9585,0.0729
+GSE334345,GSM9785752,009_Week_8,reactive_post_mepolizumab,week_4_mepo,0.9772,0.162
+GSE334345,GSM9785753,010_Week_8,reactive_post_mepolizumab,week_4_mepo,0.953,0.0729
+GSE334345,GSM9785754,011_Baseline,reactive_pre_mepolizumab,baseline,0.9634,0.0729
+GSE334345,GSM9785755,011_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9446,0.0729
+GSE334345,GSM9785756,011_Week_4,reactive_post_mepolizumab,week_4_mepo,0.9726,0.3314
+GSE334345,GSM9785757,011_Week_8,reactive_post_mepolizumab,week_4_mepo,0.9586,0.0729
+GSE334345,GSM9785758,012_Baseline,reactive_pre_mepolizumab,baseline,0.9782,0.0729
+GSE334345,GSM9785759,012_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9642,0.0729
+GSE334345,GSM9785760,012_Week_4,reactive_post_mepolizumab,week_12_mepo,0.9667,0.0729
+GSE334345,GSM9785761,012_Week_8,reactive_post_mepolizumab,week_12_mepo,0.9745,0.0729
+GSE334345,GSM9785762,013_Baseline,reactive_pre_mepolizumab,baseline,0.9603,0.1455
+GSE334345,GSM9785763,013_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9473,0.1665
+GSE334345,GSM9785764,014_Baseline,reactive_pre_mepolizumab,baseline,0.9601,0.2447
+GSE334345,GSM9785765,014_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9786,0.2468
+GSE334345,GSM9785766,014_Week_4,reactive_post_mepolizumab,week_4_mepo,0.9328,0.1576
+GSE334345,GSM9785767,014_Week_8,reactive_post_mepolizumab,week_4_mepo,0.9635,0.3197
+GSE334345,GSM9785768,015_Baseline,reactive_pre_mepolizumab,baseline,0.8869,0.0729
+GSE334345,GSM9785769,015_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9641,0.0729
+GSE334345,GSM9785770,015_Week_4,reactive_post_mepolizumab,week_4_mepo,0.952,0.0729
+GSE334345,GSM9785771,017_Baseline,reactive_pre_mepolizumab,baseline,0.9446,0.0729
+GSE334345,GSM9785772,017_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9308,0.0729
+GSE334345,GSM9785773,017_Week_8,reactive_post_mepolizumab,week_4_mepo,0.9145,0.0729
+GSE334345,GSM9785774,019_Baseline,reactive_pre_mepolizumab,baseline,0.9702,0.16
+GSE334345,GSM9785775,019_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9417,0.0729
+GSE334345,GSM9785776,019_Week_4.,reactive_post_mepolizumab,week_4_mepo,0.9657,0.2557
+GSE334345,GSM9785777,019_Week_8,reactive_post_mepolizumab,week_4_mepo,0.9605,0.2467
+GSE334345,GSM9785778,021_Baseline,reactive_pre_mepolizumab,baseline,0.9186,0.0729
+GSE334345,GSM9785779,021_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9464,0.0729
+GSE334345,GSM9785780,021_Week_4,reactive_post_mepolizumab,week_4_mepo,0.9591,0.235
+GSE334345,GSM9785781,021_Week_8,reactive_post_mepolizumab,week_4_mepo,0.943,0.0729
+GSE334345,GSM9785782,022_Baseline,reactive_pre_mepolizumab,baseline,0.9607,0.2447
+GSE334345,GSM9785783,022_Week_4,reactive_post_mepolizumab,week_4_mepo,0.9604,0.1576
+GSE334345,GSM9785784,022_Week_8,reactive_post_mepolizumab,week_4_mepo,0.9738,0.0729
+GSE334345,GSM9785785,023_Baseline,reactive_pre_mepolizumab,baseline,0.9687,0.3294
+GSE334345,GSM9785786,023_Week_12,reactive_post_mepolizumab,week_12_mepo,0.9758,0.4044
+GSE334345,GSM9785787,023_Week_4,reactive_post_mepolizumab,week_4_mepo,0.9604,0.1576
+GSE334345,GSM9785788,023_Week_8,reactive_post_mepolizumab,week_4_mepo,0.5085,0.1576
+GSE334345,GSM9785789,015_Week_8,reactive_post_mepolizumab,week_4_mepo,0.9478,0.0729
+GSE325135,GSM9596583,AAV10,reactive,GPA,0.4163,0.2492
+GSE325135,GSM9596587,LVV2,reactive,GCA,0.4232,0.3339
+GSE325135,GSM9596600,HC5,healthy,HC,0.4289,0.0729
+GSE325135,GSM9596580,AAV7,reactive,MPA,0.2512,0.4064
+GSE325135,GSM9596582,AAV9,reactive,MPA,0.411,0.2492
+GSE325135,GSM9596598,HC3,healthy,HC,0.4018,0.16
+GSE325135,GSM9596588,LVV3,reactive,GCA,0.6152,0.4186
+GSE325135,GSM9596576,AAV3,reactive,GPA,0.6353,0.16
+GSE325135,GSM9596590,LVV5,reactive,GCA,0.6045,0.3339
+GSE325135,GSM9596589,LVV4,reactive,GCA,0.4806,0.16
+GSE325135,GSM9596593,LVV8,reactive,GCA,0.6646,0.4069
+GSE325135,GSM9596594,LVV9,reactive,GCA,0.5329,0.16
+GSE325135,GSM9596581,AAV8,reactive,MPA,0.558,0.16
+GSE325135,GSM9596606,HC11,healthy,HC,0.3112,0.16
+GSE325135,GSM9596596,HC1,healthy,HC,0.4617,0.16
+GSE325135,GSM9596599,HC4,healthy,HC,0.5051,0.16
+GSE325135,GSM9596586,LVV1,reactive,GCA,0.4723,0.16
+GSE325135,GSM9596575,AAV2,reactive,GPA,0.4739,0.16
+GSE325135,GSM9596578,AAV5,reactive,EGPA,0.3242,0.2447
+GSE325135,GSM9596603,HC8,healthy,HC,0.288,0.2492
+GSE325135,GSM9596601,HC6,healthy,HC,0.318,0.16
+GSE325135,GSM9596574,AAV1,reactive,MPA,0.4645,0.3217
+GSE325135,GSM9596602,HC7,healthy,HC,0.2085,0.16
+GSE325135,GSM9596605,HC10,healthy,HC,0.0289,0.0729
+GSE325135,GSM9596592,LVV7,reactive,GCA,0.7753,0.4088
+GSE325135,GSM9596591,LVV6,reactive,GCA,0.8727,0.5665
+GSE325135,GSM9596577,AAV4,reactive,EGPA,0.3963,0.16
+GSE325135,GSM9596595,LVV10,reactive,GCA,0.2534,0.162
+GSE325135,GSM9596584,AAV11,reactive,GPA,0.7378,0.4186
+GSE325135,GSM9596579,AAV6,reactive,MPA,0.4279,0.4912
+GSE325135,GSM9596597,HC2,healthy,HC,0.2841,0.0729
+GSE325135,GSM9596604,HC9,healthy,HC,0.3322,0.16
+GSE325135,GSM9596585,AAV12,reactive,MPA,0.4945,0.16
+GSE122737,GSM3484374,control_pre_7785,healthy,uninfected_HC,0.0024,0.0871
+GSE122737,GSM3484375,control_pre_7790,healthy,uninfected_HC,0.0003,0.0847
+GSE122737,GSM3484376,HW_post_7794,reactive_post_tx,hookworm_post_tx,0.0003,0.2447
+GSE122737,GSM3484377,HW_pre_7794,reactive,hookworm_pre_tx,0.0006,0.2468
+GSE122737,GSM3484378,HW_post_7796,reactive_post_tx,hookworm_post_tx,0.0005,0.0871
+GSE122737,GSM3484379,HW_pre_7796,reactive,hookworm_pre_tx,0.0005,0.0
+GSE122737,GSM3484380,HW_post_7801,reactive_post_tx,hookworm_post_tx,0.0011,0.0871
+GSE122737,GSM3484381,HW_pre_7801,reactive,hookworm_pre_tx,0.0001,0.0871
+GSE122737,GSM3484382,HW_post_7802,reactive_post_tx,hookworm_post_tx,0.0002,0.0
+GSE122737,GSM3484383,HW_pre_7802,reactive,hookworm_pre_tx,0.0007,0.0
+GSE122737,GSM3484384,HW_post_7819,reactive_post_tx,hookworm_post_tx,0.0213,0.0871
+GSE122737,GSM3484385,HW_pre_7819,reactive,hookworm_pre_tx,0.0016,0.0
+GSE122737,GSM3484386,control_pre_7828,healthy,uninfected_HC,0.0088,0.0871
+GSE122737,GSM3484387,control_pre_7834,healthy,uninfected_HC,0.0114,0.0
+GSE122737,GSM3484388,HW_post_7837,reactive_post_tx,hookworm_post_tx,0.0016,0.0871
+GSE122737,GSM3484389,HW_pre_7837,reactive,hookworm_pre_tx,0.0006,0.0871
+GSE122737,GSM3484390,HW_post_8365,reactive_post_tx,hookworm_post_tx,0.0016,0.0
+GSE122737,GSM3484391,HW_pre_8365,reactive,hookworm_pre_tx,0.0924,0.0
+GSE122737,GSM3484392,HW_post_8366,reactive_post_tx,hookworm_post_tx,0.0005,0.2468
+GSE122737,GSM3484393,HW_pre_8366,reactive,hookworm_pre_tx,0.0021,0.2468
+GSE122737,GSM3484394,HW_post_8372,reactive_post_tx,hookworm_post_tx,0.0098,0.0871
+GSE122737,GSM3484395,HW_pre_8372,reactive,hookworm_pre_tx,0.0011,0.0
+GSE122737,GSM3484396,control_pre_8382,healthy,uninfected_HC,0.003,0.1621
+GSE122737,GSM3484397,HW_post_8386,reactive_post_tx,hookworm_post_tx,0.0019,0.0871
+GSE122737,GSM3484398,HW_pre_8386,reactive,hookworm_pre_tx,0.0036,0.1719
+GSE122737,GSM3484399,HW_post_8389,reactive_post_tx,hookworm_post_tx,0.0116,0.0871
+GSE122737,GSM3484400,HW_pre_8389,reactive,hookworm_pre_tx,0.0007,0.0871
+GSE122737,GSM3484401,control_pre_8402,healthy,uninfected_HC,0.0072,0.235
+GSE122737,GSM3484402,control_pre_8411,healthy,uninfected_HC,0.0051,0.16
+GSE122737,GSM3484403,control_pre_8417,healthy,uninfected_HC,0.0027,0.0871
+GSE122737,GSM3484404,control_pre_8418,healthy,uninfected_HC,0.0001,0.0871
+GSE137338,GSM4075729,A1_C2_ATCACG [C2],healthy,urban_HC,0.6616,0.0729
+GSE137338,GSM4075730,A2_C3_GATCAG [C3],healthy,urban_HC,0.2976,0.0
+GSE137338,GSM4075731,A3_C4_GTCCGC [C4],healthy,urban_HC,0.6261,0.16
+GSE137338,GSM4075732,B1_C14_CGATGT [C14],healthy,urban_HC,0.6998,0.173
+GSE137338,GSM4075733,B2_C15_TAGCTT [C15],healthy,urban_HC,0.1227,0.0729
+GSE137338,GSM4075666,C1_102_TTAGGC [102],reactive,helminth_infected_pre,0.7227,0.0729
+GSE137338,GSM4075670,C2_119_GGCTAC [119],reactive,helminth_infected_pre,0.5994,0.173
+GSE137338,GSM4075678,D1_930_TGACCA [930],reactive,helminth_infected_pre,0.8521,0.1763
+GSE137338,GSM4075682,D2_941_CTTGTA [941],reactive,helminth_infected_pre,0.1734,0.2602
+GSE137338,GSM4075683,D3_953_GTTTCG [953],reactive,helminth_infected_pre,0.855,0.0
+GSE137338,GSM4075690,E2_1889_AGTCAA [1889],reactive,helminth_infected_pre,0.0919,0.1002
+GSE137338,GSM4075747,E3_1999_CGTACG [1999],reactive,helminth_infected_pre,0.7603,0.2765
+GSE137338,GSM4075663,B3_1892AF_GTGAAA [1892AF],reactive_post_tx,helminth_post_tx,0.2986,0.2602
+GSE137338,GSM4075707,G1_442AF_CAGATC [442AF],reactive_post_tx,helminth_post_tx,0.5214,0.0729
+GSE137338,GSM4075695,F1_88AF_GCCAAT [88AF],reactive_post_tx,helminth_post_tx,0.7594,0.0
+GSE137338,GSM4075700,F3_101AF_GAGTGG [101AF],reactive_post_tx,helminth_post_tx,0.3941,0.0
+GSE137338,GSM4075718,H1_1889AF_ACTTGA [1889AF],reactive_post_tx,helminth_post_tx,0.4779,0.1722
+GSE137338,GSM4075699,F2_98AF_AGTTCC [98AF],reactive_post_tx,helminth_post_tx,0.2827,0.0891
+GSE137338,GSM4075711,G3_762AF_ACTGAT [762AF],reactive_post_tx,helminth_post_tx,0.517,0.0
+GSE137338,GSM4075723,H3_5113AF_ATTCCT [5113AF],reactive_post_tx,helminth_post_tx,0.2602,0.0729
+GSE137338,GSM4075710,G2_634AF_ATGTCA [634AF],reactive_post_tx,helminth_post_tx,0.5767,0.173
+GSE137338,GSM4075671,C3_135_GTGGCC [135],reactive,helminth_infected_pre,0.7724,0.0871
+GSE137338,GSM4075686,E1_1875_ACAGTG [1875],reactive,helminth_infected_pre,0.7354,0.245
+GSE137338,GSM4075722,H2_2093AF_CCGTCC [2093AF],reactive_post_tx,helminth_post_tx,0.6723,0.0729
+GSE137338,GSM4075734,A4_C5_ATCACG [C5],healthy,urban_HC,0.807,0.173
+GSE137338,GSM4075735,A5_C6_GATCAG [C6],healthy,urban_HC,0.5777,0.0729
+GSE137338,GSM4075736,A6_C7_GTCCGC [C7],healthy,urban_HC,0.595,0.173
+GSE137338,GSM4075737,B4_C17_CGATGT [C17],healthy,urban_HC,0.0276,0.0729
+GSE137338,GSM4075738,B5_C18_TAGCTT [C18],healthy,urban_HC,0.41,0.0729
+GSE137338,GSM4075739,B6_C19_GTGAAA [C19],healthy,urban_HC,0.0125,0.173
+GSE137338,GSM4075672,C4_166_TTAGGC [166],reactive,helminth_infected_pre,0.5869,0.0729
+GSE137338,GSM4075673,C5_181_GGCTAC [181],reactive,helminth_infected_pre,0.4092,0.0
+GSE137338,GSM4075674,C6_218_GTGGCC [218],reactive,helminth_infected_pre,0.0659,0.0729
+GSE137338,GSM4075748,D5_995_CTTGTA [995],reactive,helminth_infected_pre,0.17,0.162
+GSE137338,GSM4075684,D6_1097_GTTTCG [1097],reactive,helminth_infected_pre,0.0216,0.173
+GSE137338,GSM4075749,E5_5112_AGTCAA [5112],reactive,helminth_infected_pre,0.376,0.0729
+GSE137338,GSM4075692,E6_5113_CGTACG [5113],reactive,helminth_infected_pre,0.2717,0.0729
+GSE137338,GSM4075701,F4_102AF_GCCAAT [102AF],reactive_post_tx,helminth_post_tx,0.0671,0.0729
+GSE137338,GSM4075702,F5_119AF_AGTTCC [119AF],reactive_post_tx,helminth_post_tx,0.7692,0.2467
+GSE137338,GSM4075713,G5_941AF_ATGTCA [941AF],reactive_post_tx,helminth_post_tx,0.097,0.0871
+GSE137338,GSM4075714,G6_953AF_ACTGAT [953AF],reactive_post_tx,helminth_post_tx,0.5603,0.0729
+GSE137338,GSM4075712,G4_930AF_CAGATC [930AF],reactive_post_tx,helminth_post_tx,0.1229,0.16
+GSE137338,GSM4075726,H6_20109AF_ATTCCT [20109AF],reactive_post_tx,helminth_post_tx,0.3697,0.0729
+GSE137338,GSM4075724,H4_8107AF_ACTTGA [8107AF],reactive_post_tx,helminth_post_tx,0.0199,0.0729
+GSE137338,GSM4075725,H5_19100AF_CCGTCC [19100AF],reactive_post_tx,helminth_post_tx,0.495,0.173
+GSE137338,GSM4075703,F6_135AF_GAGTGG [135AF],reactive_post_tx,helminth_post_tx,0.0715,0.16
+GSE137338,GSM4075691,E4_2093_ACAGTG [2093],reactive,helminth_infected_pre,0.7711,0.2586
+GSE137338,GSM4075750,D4_969_TGACCA [969],reactive,helminth_infected_pre,0.1885,0.2599
+GSE137338,GSM4075740,A7_C8_ATCACG [C8],healthy,urban_HC,0.2094,0.1478
+GSE137338,GSM4075741,A8_C9_GATCAG [C9],healthy,urban_HC,0.5061,0.0729
+GSE137338,GSM4075742,A9_C10_GTCCGC [C10],healthy,urban_HC,0.5048,0.0729
+GSE137338,GSM4075743,B7_C20_CGATGT [C20],healthy,urban_HC,0.1589,0.2447
+GSE137338,GSM4075664,B8_37_TAGCTT [37],reactive,helminth_infected_pre,0.1848,0.1002
+GSE137338,GSM4075675,C7_220_TTAGGC [220],reactive,helminth_infected_pre,0.4503,0.0729
+GSE137338,GSM4075676,C8_221_GGCTAC [221],reactive,helminth_infected_pre,0.8515,0.0729
+GSE137338,GSM4075677,C9_351_GTGGCC [351],reactive,helminth_infected_pre,0.7809,0.2347
+GSE137338,GSM4075685,D7_1248_TGACCA [1248],reactive,helminth_infected_pre,0.1683,0.3493
+GSE137338,GSM4075751,D8_1287_CTTGTA [1287],reactive,helminth_infected_pre,0.6592,0.3328
+GSE137338,GSM4075693,E7_8107_ACAGTG [8107],reactive,helminth_infected_pre,0.0356,0.0729
+GSE137338,GSM4075694,E9_19100_CGTACG [19100],reactive,helminth_infected_pre,0.3595,0.173
+GSE137338,GSM4075704,F7_166AF_GCCAAT [166AF],reactive_post_tx,helminth_post_tx,0.5123,0.0
+GSE137338,GSM4075706,F9_218AF_GAGTGG [218AF],reactive_post_tx,helminth_post_tx,0.0558,0.0
+GSE137338,GSM4075715,G7_1097AF_CAGATC [1097AF],reactive_post_tx,helminth_post_tx,0.3691,0.0729
+GSE137338,GSM4075716,G8_1248AF_ATGTCA [1248AF],reactive_post_tx,helminth_post_tx,0.0612,0.1873
+GSE137338,GSM4075705,F8_181AF_AGTTCC [181AF],reactive_post_tx,helminth_post_tx,0.1824,0.0
+GSE137338,GSM4075727,H8_145AF_CCGTCC [145AF],reactive_post_tx,helminth_post_tx,0.1293,0.0729
+GSE137338,GSM4075728,H9_463AF_ATTCCT [463AF],reactive_post_tx,helminth_post_tx,0.2198,0.0729
+GSE137338,GSM4075717,G9_1612AF_ACTGAT [1612AF],reactive_post_tx,helminth_post_tx,0.3254,0.173
+GSE137338,GSM4075665,B9_52_GTGAAA [52],reactive,helminth_infected_pre,0.5113,0.0
+GSE137338,GSM4075753,D9_1372_GTTTCG [1372],reactive,helminth_infected_pre,0.5928,0.0
+GSE137338,GSM4075754,E8_15104_AGTCAA [15104],reactive,helminth_infected_pre,0.4595,0.0729
+GSE137338,GSM4075744,A10_C11_ATCACG [C11],healthy,urban_HC,0.0295,0.0729
+GSE137338,GSM4075745,A11_C12_GATCAG [C12],healthy,urban_HC,0.3663,0.173
+GSE137338,GSM4075746,A12_C13_GTCCGC [C13],healthy,urban_HC,0.5821,0.0729
+GSE137338,GSM4075660,B10_88_CGATGT [88],reactive,helminth_infected_pre,0.4065,0.1002
+GSE137338,GSM4075661,B11_98_TAGCTT [98],reactive,helminth_infected_pre,0.4479,0.0891
+GSE137338,GSM4075662,B12_101_GTGAAA [101],reactive,helminth_infected_pre,0.0708,0.0871
+GSE137338,GSM4075667,C10_442_TTAGGC [442],reactive,helminth_infected_pre,0.5415,0.0729
+GSE137338,GSM4075668,C11_634_GGCTAC [634],reactive,helminth_infected_pre,0.2557,0.0
+GSE137338,GSM4075669,C12_762_GTGGCC [762],reactive,helminth_infected_pre,0.7429,0.0
+GSE137338,GSM4075679,D10_1612_TGACCA [1612],reactive,helminth_infected_pre,0.036,0.0
+GSE137338,GSM4075680,D11_1719_CTTGTA [1719],reactive,helminth_infected_pre,0.2246,0.075
+GSE137338,GSM4075681,D12_511_GTTTCG [511],reactive,helminth_infected_pre,0.5558,0.0729
+GSE137338,GSM4075687,E10_20109_ACAGTG [20109],reactive,helminth_infected_pre,0.6792,0.0729
+GSE137338,GSM4075696,F10_220AF_GCCAAT [220AF],reactive_post_tx,helminth_post_tx,0.6118,0.0729
+GSE137338,GSM4075697,F11_221AF_AGTTCC [221AF],reactive_post_tx,helminth_post_tx,0.3378,0.0729
+GSE137338,GSM4075688,E11_37AF_AGTCAA [37AF],reactive_post_tx,helminth_post_tx,0.3381,0.0729
+GSE137338,GSM4075719,H10_1259AF_ACTTGA [1259AF],reactive_post_tx,helminth_post_tx,0.5991,0.2602
+GSE137338,GSM4075708,G10_1719AF_CAGATC [1719AF],reactive_post_tx,helminth_post_tx,0.17,0.0729
+GSE137338,GSM4075698,F12_351AF_GAGTGG [351AF],reactive_post_tx,helminth_post_tx,0.0198,0.1597
+GSE137338,GSM4075720,H11_1533AF_CCGTCC [1533AF],reactive_post_tx,helminth_post_tx,0.7079,0.0729
+GSE137338,GSM4075721,H12_511AF_ATTCCT [511AF],reactive_post_tx,helminth_post_tx,0.1537,0.0
+GSE137338,GSM4075689,E12_52AF_CGTACG [52AF],reactive_post_tx,helminth_post_tx,0.3816,0.16
+GSE137338,GSM4075709,G12_1875AF_ACTGAT [1875AF],reactive_post_tx,helminth_post_tx,0.6274,0.3514
+GSE137338,GSM4075653,3_S3_ensembl [1892],reactive,helminth_infected_pre,0.3287,0.1873
+GSE137338,GSM4075654,4_S4_ensembl [463],reactive,helminth_infected_pre,0.5686,0.0
+GSE137338,GSM4075656,6_S6_ensembl [1259],reactive,helminth_infected_pre,0.5017,0.1002
+GSE137338,GSM4075657,7_S7_ensembl [445],reactive,helminth_infected_pre,0.3422,0.0871
+GSE137338,GSM4075659,9_S9_ensembl [1533],reactive,helminth_infected_pre,0.8222,0.0729
+GSE137338,GSM4075646,10_S10_ensembl [96],reactive,helminth_infected_pre,0.4187,0.0
+GSE137338,GSM4075647,11_S11_ensembl [145],reactive,helminth_infected_pre,0.0484,0.0
+GSE137338,GSM4075648,12_S12_ensembl [780],reactive,helminth_infected_pre,0.5303,0.0871
+GSE137338,GSM4075649,13_S13_ensembl [1998],reactive,helminth_infected_pre,0.0791,0.173
+GSE137338,GSM4075650,14_S14_ensembl [1383],reactive,helminth_infected_pre,0.0769,0.0
+GSE137338,GSM4075652,2_S2_ensembl [445AF],reactive_post_tx,helminth_post_tx,0.2037,0.0
+GSE137338,GSM4075651,15_S15_ensembl [1383AF],reactive_post_tx,helminth_post_tx,0.1325,0.162
+GSE137338,GSM4075655,5_S5_ensembl [780AF],reactive_post_tx,helminth_post_tx,0.0676,0.173
+GSE137338,GSM4075658,8_S8_ensembl [1998AF],reactive_post_tx,helminth_post_tx,0.7374,0.173
+GSE137338,GSM4075645,1_S1_ensembl [96AF],reactive_post_tx,helminth_post_tx,0.4686,0.0

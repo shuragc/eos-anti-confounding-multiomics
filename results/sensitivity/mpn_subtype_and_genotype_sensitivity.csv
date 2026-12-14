@@ -1,0 +1,46 @@
+cohort,validation_mode,stratification,subgroup,n,mean_P_LASSO_or_kTSP,mean_P_ENet,mean_P_XGB,sensitivity_at_0.5,AUROC_vs_Reactive_LOCO,AUROC_vs_MatchedHC
+GSE26049,Strict_Nested_LOCO_M2,Clinical_Subtype,ET,19,0.7358,0.7353,0.7658,0.7368,0.9008,0.8997
+GSE26049,Strict_Nested_LOCO_M2,Clinical_Subtype,Matched_HC,21,0.1366,0.1297,0.0691,0.0476,,
+GSE26049,Strict_Nested_LOCO_M2,Clinical_Subtype,PMF_MF,9,0.7596,0.7651,0.7781,0.7778,0.9041,0.9153
+GSE26049,Strict_Nested_LOCO_M2,Clinical_Subtype,PV,41,0.8987,0.8869,0.8615,0.9268,0.9598,0.9686
+GSE61629,Strict_Nested_LOCO_M2,Clinical_Subtype,ET,8,0.6342,0.5995,0.6027,0.625,0.9049,0.9702
+GSE61629,Strict_Nested_LOCO_M2,Clinical_Subtype,Matched_HC,21,0.0536,0.0428,0.0464,0.0,,
+GSE61629,Strict_Nested_LOCO_M2,Clinical_Subtype,PMF_MF,4,0.8923,0.8647,0.7675,1.0,0.9916,1.0
+GSE61629,Strict_Nested_LOCO_M2,Clinical_Subtype,PV,21,0.8158,0.7946,0.7867,0.8095,0.9769,0.9932
+GSE54644,Strict_Nested_LOCO_M2,Clinical_Subtype,ET,47,0.6215,0.5544,0.3897,0.617,0.8051,0.8221
+GSE54644,Strict_Nested_LOCO_M2,Clinical_Subtype,Matched_HC,11,0.1106,0.0883,0.0062,0.0909,,
+GSE54644,Strict_Nested_LOCO_M2,Clinical_Subtype,PMF_MF,18,0.7727,0.6968,0.6193,0.8333,0.8725,0.899
+GSE54644,Strict_Nested_LOCO_M2,Clinical_Subtype,PV,28,0.7244,0.7065,0.4748,0.75,0.9032,0.9286
+POOLED_HC_MPN(3),Strict_Nested_LOCO_M2,Clinical_Subtype,ET,74,0.6522,0.6057,0.5093,0.6486,0.8405,0.8618
+POOLED_HC_MPN(3),Strict_Nested_LOCO_M2,Clinical_Subtype,PV,90,0.8251,0.8093,0.7237,0.8444,0.9462,0.9602
+POOLED_HC_MPN(3),Strict_Nested_LOCO_M2,Clinical_Subtype,PMF_MF,31,0.7844,0.7383,0.6845,0.8387,0.8971,0.9227
+GSE54644,Strict_Nested_LOCO_M2,Driver_Zygosity,Normal_Gran,11,0.1106,0.0883,0.0062,0.0909,,
+GSE54644,Strict_Nested_LOCO_M2,Driver_Zygosity,CALR_Mutant,21,0.5297,0.4622,0.4051,0.5238,0.7045,0.7532
+GSE54644,Strict_Nested_LOCO_M2,Driver_Zygosity,Triple_Negative_or_JAK2WT,12,0.3604,0.3104,0.2435,0.4167,0.5517,0.6439
+GSE54644,Strict_Nested_LOCO_M2,Driver_Zygosity,JAK2V617F_Heterozygous,32,0.7245,0.6555,0.4218,0.7188,0.9266,0.9347
+GSE54644,Strict_Nested_LOCO_M2,Driver_Zygosity,JAK2V617F_Homozygous,25,0.8861,0.8749,0.637,0.92,0.9914,0.9782
+GSE54644,Strict_Nested_LOCO_M2,Driver_Zygosity,MPL_W515_Mutant,2,0.8491,0.5974,0.4923,1.0,0.9936,0.9545
+GSE54644,Strict_Nested_LOCO_M2,TET2_CoMutation,TET2_MUT,7,0.833,0.7881,0.7282,0.8571,0.9622,0.974
+GSE54644,Strict_Nested_LOCO_M2,TET2_CoMutation,TET2_WT,86,0.6694,0.6147,0.4379,0.686,0.8384,0.8605
+GSE159514,Frozen_Blind_External_kTSP,Clinical_Stage,Overt-PMF,37,0.708,0.9989,0.9904,0.973,1.0,
+GSE159514,Frozen_Blind_External_kTSP,Clinical_Stage,PET,26,0.7409,0.9993,0.9916,0.9231,1.0,
+GSE159514,Frozen_Blind_External_kTSP,Clinical_Stage,PPV,16,0.7757,0.9996,0.9913,1.0,1.0,
+GSE159514,Frozen_Blind_External_kTSP,Clinical_Stage,Pre-PMF,35,0.6107,0.9982,0.9724,0.8286,0.9997,
+GSE159514,Frozen_Blind_External_kTSP,Driver_Genotype,CALR Type 1,21,0.6715,0.9989,0.9853,0.8571,0.9998,
+GSE159514,Frozen_Blind_External_kTSP,Driver_Genotype,CALR Type 2,8,0.6299,0.9983,0.9905,1.0,1.0,
+GSE159514,Frozen_Blind_External_kTSP,Driver_Genotype,JAK2V617F,54,0.7374,0.9992,0.9837,0.9259,0.9999,
+GSE159514,Frozen_Blind_External_kTSP,Driver_Genotype,MPL,11,0.6473,0.998,0.9901,1.0,1.0,
+GSE159514,Frozen_Blind_External_kTSP,Driver_Genotype,TN,18,0.6567,0.9987,0.9842,0.8889,1.0,
+GSE300470,Frozen_Blind_External_kTSP,Clinical_Stage,"PMF, overt fibrotic stage",181,0.5883,0.9707,0.9555,0.7293,0.9821,
+GSE300470,Frozen_Blind_External_kTSP,Clinical_Stage,"PMF, prefibrotic/early stage",28,0.3778,0.9587,0.9479,0.2143,0.8651,
+GSE300470,Frozen_Blind_External_kTSP,Clinical_Stage,Post ET-MF,80,0.6041,0.9723,0.9588,0.725,0.9862,
+GSE300470,Frozen_Blind_External_kTSP,Clinical_Stage,Post PV-MF,69,0.6203,0.9747,0.9623,0.8116,0.9924,
+GSE300470,Frozen_Blind_External_kTSP,Driver_Genotype,CALR,59,0.5677,0.9687,0.9585,0.678,0.9723,
+GSE300470,Frozen_Blind_External_kTSP,Driver_Genotype,JAK2V617F,181,0.6104,0.9711,0.958,0.768,0.9907,
+GSE300470,Frozen_Blind_External_kTSP,Driver_Genotype,MPL,16,0.6229,0.9905,0.9569,0.8125,0.9899,
+GSE300470,Frozen_Blind_External_kTSP,Driver_Genotype,Not_Tested,73,0.5496,0.9684,0.9567,0.6438,0.9469,
+GSE300470,Frozen_Blind_External_kTSP,Driver_Genotype,Triple_Negative_TN,29,0.4872,0.9693,0.9481,0.4483,0.9556,
+GSE300470,Frozen_Blind_External_kTSP,DIPSS_Risk,High,46,0.6842,0.9599,0.9655,0.9348,0.9972,
+GSE300470,Frozen_Blind_External_kTSP,DIPSS_Risk,Intermediate-1,105,0.5575,0.9843,0.9556,0.619,0.9765,
+GSE300470,Frozen_Blind_External_kTSP,DIPSS_Risk,Intermediate-2,161,0.6042,0.9653,0.9585,0.7702,0.9893,
+GSE300470,Frozen_Blind_External_kTSP,DIPSS_Risk,Low,46,0.4545,0.9709,0.9459,0.4348,0.9058,

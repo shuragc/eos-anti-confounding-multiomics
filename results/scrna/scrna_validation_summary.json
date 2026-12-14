@@ -1,0 +1,46 @@
+{
+  "cell_level_validation": {
+    "All_Cells": {
+      "n_neoplastic_cells": 2853,
+      "n_reactive_cells": 5660,
+      "mean_neoplastic_index": -0.0347,
+      "mean_reactive_index": -0.019,
+      "delta": -0.0157,
+      "rank_biserial_r": -0.2178,
+      "mannwhitney_p": 1.0
+    },
+    "Putative_Eosinophils": {
+      "n_neoplastic_cells": 272,
+      "n_reactive_cells": 1502,
+      "mean_neoplastic_index": -0.0216,
+      "mean_reactive_index": -0.0134,
+      "delta": -0.0082,
+      "rank_biserial_r": -0.171,
+      "mannwhitney_p": 0.999996542930603
+    }
+  },
+  "pseudobulk_all_cells_blind_transfer": {
+    "n_reactive_donors": 26,
+    "n_neoplastic_donors": 18,
+    "prob_Frozen_RankENet_AUROC": 0.235,
+    "prob_Frozen_RankENet_AUPRC": 0.3075,
+    "prob_Frozen_RankXGB_AUROC": 0.1132,
+    "prob_Frozen_RankXGB_AUPRC": 0.35,
+    "prob_Frozen_kTSP_AUROC": 0.2703,
+    "prob_Frozen_kTSP_AUPRC": 0.3924,
+    "pb_Net_Module_Score_AUROC": 0.2372,
+    "pb_Net_Module_Score_AUPRC": 0.3104
+  },
+  "pseudobulk_eosinophils_blind_transfer": {
+    "n_reactive_donors": 26,
+    "n_neoplastic_donors": 18,
+    "prob_Frozen_RankENet_AUROC": 0.2158,
+    "prob_Frozen_RankENet_AUPRC": 0.2922,
+    "prob_Frozen_RankXGB_AUROC": 0.0737,
+    "prob_Frozen_RankXGB_AUPRC": 0.2841,
+    "prob_Frozen_kTSP_AUROC": 0.2799,
+    "prob_Frozen_kTSP_AUPRC": 0.4118,
+    "pb_Net_Module_Score_AUROC": 0.1774,
+    "pb_Net_Module_Score_AUPRC": 0.287
+  }
+}

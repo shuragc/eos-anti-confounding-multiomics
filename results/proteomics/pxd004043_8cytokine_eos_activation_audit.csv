@@ -1,0 +1,440 @@
+gene,lf_observed,lf_sig_single_cyt,lf_sig_paired_cyt,d2ge_sig_abundance,d2ge_sig_phospho,cytokine_blocks_single_lf,in_core_24,in_trans_30,in_eos_canonical,in_robust_meta_de,deconvolution_class,functional_module
+ABCA12,True,True,False,False,False,"Eot1, 24 h; Eot2, 24 h; IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ABCF1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ABL2,False,True,False,False,False,"IL4, 24 h; RANTES, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ACO2,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ACOX3,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ACTB,True,False,True,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ACTBL2,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ACTC1,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+ACTG1,False,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ACTN4,False,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ACTR3,False,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ADAM5,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ADC,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ADCY6,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ADNP,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+AFF4,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Partially_Lineage_Attenuated,Background
+AGBL1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+AHNAK2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+AK9,True,True,False,False,False,"Eot2, 24 h; IL4, 1 h",False,False,False,False,Not_in_Bulk_Meta,Other
+ALB,True,False,False,True,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ALDH18A1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ALDH1A2,True,True,False,False,False,"GMCSF, 24 h; IL3, 24 h; IL4, 1 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ALDH8A1,True,False,False,False,False,,False,False,False,False,Intrinsic_Lineage_Independent,Background
+ALDOA,True,False,True,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ALDOC,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ALS2,True,True,False,False,False,"RANTES, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+AMFR,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ANK3,True,True,False,False,False,"GMCSF, 24 h; IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ANKAR,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ANKFN1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ANO8,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ANXA1,True,True,False,True,True,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ANXA11,True,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ANXA2,True,True,False,False,False,"Eot1, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ANXA4,True,True,False,False,False,"Eot1, 24 h; Eot2, 24 h; IL3, 24 h",False,False,False,True,Intrinsic_Lineage_Independent,Module_A_Reactive
+ANXA5,True,False,True,False,False,,False,False,False,True,Intrinsic_Lineage_Independent,Module_A_Reactive
+ANXA6,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+AREG,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ARHGAP32,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ARHGAP5,True,True,False,False,False,"GMCSF, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ARHGDIB,True,True,True,False,True,"RANTES, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ARHGEF1,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ARHGEF10L,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ARID5A,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+ARPC2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ARPC3,True,False,True,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ARPC4,True,False,False,False,False,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_A_Reactive
+ARSB,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ASAH2,True,True,False,False,False,"Eot1, 24 h; IL13, 24 h; IL4, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+ASB2,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ASL,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ATAD2B,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ATM,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ATP6V1A,True,True,False,False,False,"IL3, 1 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ATP6V1E1,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ATXN7L2,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+AXDND1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+BAZ1B,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+BBS7,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+BFSP1,True,True,False,False,False,"IL4, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+BICC1,True,True,False,False,False,"Eot2, 24 h; IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+BID,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+C10orf68,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+C10orf90,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+CALM1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CALM2,False,False,False,False,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+CAP1,True,False,False,True,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+CAPG,True,False,False,True,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CAPNS1,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CAPZA1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CAPZB,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CAT,True,False,True,True,False,,False,False,False,True,Intrinsic_Lineage_Independent,Module_A_Reactive
+CCDC110,True,True,False,False,False,"RANTES, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+CCDC122,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+CCDC147,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+CCT2,False,False,False,False,True,,False,False,False,True,Partially_Lineage_Attenuated,Module_A_Reactive
+CDC42BPB,True,True,False,False,False,"IL13, 24 h; IL3, 1 h",False,False,False,False,Partially_Lineage_Attenuated,Background
+CDC6,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CDK11B,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+CDK12,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CEACAM8,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CENPE,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CEP112,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+CEP350,True,False,False,False,False,,False,False,False,False,Intrinsic_Lineage_Independent,Background
+CEP85,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CERS2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CFL1,True,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CHADL,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+CIT,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+CLC,True,False,True,True,True,,False,True,True,False,Hemogram_Remodeling_Proxy,Background
+CLCA2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CLIC1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CMYA5,True,True,False,False,False,"GMCSF, 1 h; IL13, 1 h; IL3, 1 h",False,False,False,False,Not_in_Bulk_Meta,Other
+CORO1A,True,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+COTL1,True,False,True,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+CPSF1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CROCC,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CS,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CSE1L,True,True,False,False,False,"Eot2, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+CTPS2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+DARS,True,True,False,False,False,"RANTES, 1 h",False,False,False,False,Not_in_Bulk_Meta,Other
+DDX41,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+DHX30,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+DHX57,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+DMD,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+DNA2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+DNAH5,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+DNAH7,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+DNM1L,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+DOCK1,True,True,False,False,False,"IL13, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+DOCK2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+EEF1A1P5,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+EEF1G,False,False,False,False,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+EFCAB6,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+EFHD2,True,False,True,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ELANE,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ENGASE,True,True,False,False,False,"IL13, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+ENO1,True,False,True,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ENTPD7,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+EPX,True,False,False,True,True,,False,False,True,False,Hemogram_Remodeling_Proxy,Background
+EVPL,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+EXOC6B,True,False,False,False,False,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_B_Clonal_TK
+EZR,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+FAM208B,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+FAM47A,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+FAM47C,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+FBP1,True,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+FER1L5,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+FKBP1A,True,False,True,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+FLG2,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+FSCN3,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+FTL,True,False,False,False,True,,False,False,False,False,Partially_Lineage_Attenuated,Background
+G6PD,True,True,False,True,True,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GAPDH,True,False,True,True,True,,False,False,False,False,Partially_Lineage_Attenuated,Background
+GART,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GBF1,True,True,False,False,False,"Eot1, 24 h; IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GCA,False,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GCC2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GDI2,False,False,False,False,True,,False,False,False,True,Partially_Lineage_Attenuated,Module_A_Reactive
+GOLGA2,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+GOLGA6L1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+GOLGB1,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+GPI,True,True,True,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GRIN2D,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GSN,True,False,True,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GSR,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GSS,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GSTM4,False,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GSTP1,True,True,True,False,True,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+GUCY2F,True,True,False,False,False,"IL3, 24 h; IL5, 24 h",False,False,False,False,Partially_Lineage_Attenuated,Background
+H2AFZ,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HARS2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HAUS8,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HBA1,False,False,False,False,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+HBB,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HDHD2,False,False,False,True,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+HEATR4,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H1A,True,True,False,False,False,"IL13, 24 h; IL5, 24 h; RANTES, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H1B,True,False,True,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H1C,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H1D,True,False,True,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H1E,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H1T,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H2AH,False,False,False,False,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H2BB,True,False,True,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H2BD,True,False,True,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST1H4A,True,True,True,False,True,"GMCSF, 24 h; IL5, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+HIST2H2BC,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HIST3H3,True,False,True,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HMGB1,True,False,True,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HMGB1P1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+HMGB2,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HMGN1,True,False,True,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HMGN2,True,False,True,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HNRNPA1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HNRNPA2B1,True,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HNRNPC,False,False,False,True,False,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_A_Reactive
+HNRNPD,False,False,False,True,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HNRNPL,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HNRNPM,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HSP90B1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HSPA1A,False,False,False,False,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+HSPA2,True,True,False,False,False,"IL4, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+HSPA5,True,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HSPA8,False,False,False,True,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+HSPA9,False,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+HYOU1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+IGF2R,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+IK,True,False,True,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ILK,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+IQCE,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ITIH2,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KALRN,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+KAT2B,True,False,False,False,False,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_B_Clonal_TK
+KDM5D,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KIAA1324L,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+KIAA1875,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+KIFC3,True,False,False,False,False,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_B_Clonal_TK
+KMT2A,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KMT2C,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+KRT1,True,True,False,False,True,"IL5, 24 h",False,False,False,True,Hemogram_Remodeling_Proxy,Module_B_Clonal_TK
+KRT10,False,False,False,True,True,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_A_Reactive
+KRT106,False,False,False,True,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+KRT13,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT14,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT15,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT16,True,False,False,False,True,,False,False,False,False,Intrinsic_Lineage_Independent,Background
+KRT17,True,True,False,False,False,"Eot1, 1 h; IL13, 1 h; RANTES, 1 h",False,False,False,False,Partially_Lineage_Attenuated,Background
+KRT2,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT222,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+KRT24,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT26,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+KRT4,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT5,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT7,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT73,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+KRT74,True,True,False,False,False,"IL13, 24 h; RANTES, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+KRT75,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT76,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+KRT79,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+KRT8,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+KRT9,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LAMTOR3,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LASP1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LCP1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LMNB1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LONP2,True,True,False,False,False,"IL4, 24 h; IL5, 24 h; RANTES, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+LPL,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LRP1B,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LRRC20,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LRRC71,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+LRRC8D,True,True,False,False,False,"IL3, 1 h; IL4, 1 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LRRK1,True,True,False,False,False,"GMCSF, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LSP1,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LTF,False,False,False,True,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+LYZ,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+MACF1,True,True,False,False,False,"GMCSF, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MAD1L1,True,True,False,False,False,"IL13, 24 h; IL4, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MALT1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MAP3K10,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+MDC1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MDN1,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MGAT2,True,False,False,False,False,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_A_Reactive
+MICALL2,True,True,False,False,False,"Eot2, 1 h; IL13, 1 h; IL5, 1 h",False,False,False,False,Not_in_Bulk_Meta,Other
+MNDA,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MPO,True,True,False,False,False,"GMCSF, 24 h; IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MSN,True,True,True,False,True,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MXRA5,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYCLP1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+MYH1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYH10,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYH11,True,True,False,False,False,"IL13, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYH14,True,True,False,False,False,"GMCSF, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYH2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYH7B,True,True,False,False,False,"IL5, 1 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYH8,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYH9,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYL12A,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYL6,True,False,True,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+MYO9B,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+NAGK,False,False,False,True,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+NAPRT1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+NBN,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+NCF1B,True,False,True,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+NCF1C,True,False,False,True,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+NCF2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+NCKAP1,True,False,False,False,False,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_B_Clonal_TK
+NDUFS1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+NEK1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+NEK10,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+NEK3,True,True,False,False,False,"IL3, 24 h; IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+NFKBIB,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+NME1-NME2,False,False,False,False,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+NONO,False,False,False,True,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+NOS3,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+NR2E3,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+NR3C1,True,False,False,False,False,,False,False,False,False,Intrinsic_Lineage_Independent,Background
+NSUN4,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+OBSL1,True,True,False,False,False,"Eot1, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+OSBPL10,True,True,False,False,False,"GMCSF, 1 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+OSBPL1A,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+OTUD4,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+OVCH1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+P4HB,False,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PAK2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PANX1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PARD3,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PARP4,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PBRM1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+PCLO,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PDCD6IP,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PDIA3,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PDLIM5,True,True,False,False,False,"IL3, 24 h",False,False,False,True,Partially_Lineage_Attenuated,Module_B_Clonal_TK
+PEAK1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PEO1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+PFN1,True,True,True,True,True,"IL3, 24 h",False,False,False,False,Partially_Lineage_Attenuated,Background
+PGAM1,True,False,True,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PGAM4,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+PGD,True,False,True,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PGK1,True,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PGLS,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PHTF2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PIEZO2,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+PKD1L1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+PKM,True,False,True,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PLS3,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PNP,True,False,True,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+POLG,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+POLN,True,True,False,False,False,"Eot1, 24 h; GMCSF, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+POLQ,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+POTEE,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+POTEF,False,False,False,True,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+PPBP,False,False,False,True,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PPIA,True,False,False,False,True,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_A_Reactive
+PPIB,True,False,False,False,False,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_A_Reactive
+PPIC,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PPP1R12B,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PPP1R9A,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PRDM2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PRDX1,False,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PRDX2,False,False,False,False,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+PRDX5,False,False,False,False,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+PRG2,True,True,False,False,False,"IL13, 24 h",False,False,True,False,Hemogram_Remodeling_Proxy,Background
+PRG3,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PSMA4,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PSMB10,False,False,False,False,True,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_A_Reactive
+PTK7,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+PTPRM,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+PXDN,True,False,False,False,False,,False,False,False,False,Intrinsic_Lineage_Independent,Background
+PYGL,False,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+RAD50,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+RAD51AP2,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+RBMX,True,False,True,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+RET,True,True,False,False,False,"Eot2, 24 h; RANTES, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+RGS22,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+RGS3,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+RHPN1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+RNASE2,True,True,False,False,False,"GMCSF, 24 h; IL4, 24 h; IL5, 24 h",False,False,True,False,Hemogram_Remodeling_Proxy,Background
+RNASE3,True,True,True,False,False,"GMCSF, 24 h",False,False,True,False,Hemogram_Remodeling_Proxy,Background
+RNF207,True,True,False,False,False,"Eot1, 1 h; IL13, 1 h; IL3, 1 h",False,False,False,False,Not_in_Bulk_Meta,Other
+RPA2,False,False,False,True,False,,False,False,False,True,Partially_Lineage_Attenuated,Module_A_Reactive
+RPL9,True,True,False,False,False,"IL13, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+RPS27A,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+RRAS2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+S100A11,True,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+S100A4,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+S100A6,True,False,True,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+S100A8,True,False,True,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+S100A9,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SACS,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SASS6,True,True,False,False,False,"IL3, 24 h; IL5, 24 h; RANTES, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+SBF2,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SCIN,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SCN11A,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SEMA4B,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SERPINA1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SERPINB1,True,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SFPQ,True,False,False,False,False,,False,False,False,False,Intrinsic_Lineage_Independent,Background
+SGK3,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SGOL1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SH3BGRL3,True,False,False,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SH3D21,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SLAMF1,True,True,False,False,False,"Eot2, 1 h",False,False,False,False,Partially_Lineage_Attenuated,Background
+SLC25A27,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SLC27A2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SLC4A1AP,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SLC9C2,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SLITRK6,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SLTM,True,True,False,False,False,"Eot1, 1 h; IL3, 1 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SMEK1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SNAPC4,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SNRNP200,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Intrinsic_Lineage_Independent,Background
+SOGA3,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SORT1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SOWAHA,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SP100,True,True,False,False,False,"GMCSF, 24 h; RANTES, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SPATA1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SPEG,True,True,False,False,False,"GMCSF, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+SPG11,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SPOCD1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+SPTBN2,True,True,False,False,False,"IL13, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SRRM1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SSH3,True,True,False,False,False,"Eot2, 24 h; GMCSF, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+STIP1,False,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+STMN1,True,False,True,False,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+STMN2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+STX19,True,True,False,False,False,"GMCSF, 24 h; IL3, 1 h",False,False,False,False,Not_in_Bulk_Meta,Other
+SYNE1,True,True,False,False,False,"IL13, 1 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+SYNE2,True,True,False,False,False,"Eot1, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TAGLN2,True,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TAGLN3,True,True,False,False,False,"IL5, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TALDO1,True,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TANC1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+TANC2,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+TBC1D24,True,True,False,False,False,"Eot2, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+TKT,True,False,True,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TLN1,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+TLN2,True,True,False,False,False,"Eot2, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TLR1,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TMEM132A,True,False,False,False,False,,False,False,False,False,Intrinsic_Lineage_Independent,Background
+TMSB10,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TMSB4X,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+TMTC3,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+TNFRSF10A,True,True,False,False,False,"Eot2, 24 h; RANTES, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+TPI1,True,True,True,False,False,"IL13, 24 h; RANTES, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TPM1,True,False,True,False,False,,False,False,False,True,Hemogram_Remodeling_Proxy,Module_B_Clonal_TK
+TPT1,False,False,False,False,True,,False,False,False,False,Not_in_Bulk_Meta,Other
+TRAF3IP2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TRIP4,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TRPC5,True,True,False,False,False,"IL3, 24 h",False,False,False,False,Not_in_Bulk_Meta,Other
+TTLL5,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TTN,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TUBA1B,False,False,False,False,True,,False,False,False,True,Partially_Lineage_Attenuated,Module_A_Reactive
+TUFM,False,False,False,True,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TXN,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+TYK2,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+UBR4,True,False,False,False,False,,False,False,False,False,Partially_Lineage_Attenuated,Background
+UGP2,False,False,False,True,True,,False,False,False,False,Intrinsic_Lineage_Independent,Background
+UHRF2,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+VASP,True,False,True,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+VCL,True,False,False,True,True,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+VEPH1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+VIM,True,True,False,False,False,"IL3, 1 h; IL3, 24 h",False,False,False,False,Partially_Lineage_Attenuated,Background
+VPS13C,True,False,False,False,False,,False,False,False,False,Intrinsic_Lineage_Independent,Background
+WNT5A,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+XRRA1,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+XYLB,True,True,False,False,False,"Eot2, 24 h; RANTES, 24 h",False,False,False,False,Hemogram_Remodeling_Proxy,Background
+XYLT2,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+YWHAG,False,False,False,True,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+YWHAZ,False,False,False,False,True,,False,False,False,False,Partially_Lineage_Attenuated,Background
+ZBTB48,True,True,False,False,False,"IL13, 24 h",False,False,False,False,Partially_Lineage_Attenuated,Background
+ZCCHC11,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ZFAND4,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ZMYND15,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ZNF423,True,False,False,False,False,,False,False,False,False,Hemogram_Remodeling_Proxy,Background
+ZNF469,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ZNF483,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ZNF579,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other
+ZNF714,True,False,False,False,False,,False,False,False,False,Not_in_Bulk_Meta,Other

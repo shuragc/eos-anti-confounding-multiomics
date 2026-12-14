@@ -1,0 +1,7 @@
+Residualization_Method,n_unique_subjects_GSE115823,n_hemogram_proxy_genes,n_intrinsic_genes,Hemogram_Proxy_Median_R2_RealCBC,Hemogram_Proxy_Mean_R2_RealCBC,Intrinsic_Core_Median_R2_RealCBC,Intrinsic_Core_Mean_R2_RealCBC,Pct_RealCBC_Variance_Removed_in_Proxies
+Unadjusted_log2CPM,105,637,195,0.1265,0.1504,0.1291,0.1453,0.0
+M2_HC_Anchored_Only (No Residualization),105,637,195,0.1269,0.1505,0.1275,0.1454,-0.1
+Wang_SVD_Latent_Resid (External HC Top-3 SVD),105,637,195,0.0743,0.0988,0.0759,0.1001,34.3
+"M2_7Lin_HCOnlyFit (External WB HC Ridge, Zero-Leak)",105,637,195,0.1478,0.1797,0.134,0.163,-19.5
+Wang_OLS_7Lin_Resid (In-Cohort OLS),105,637,195,0.0719,0.0849,0.07,0.0808,43.6
+Oracle_Real_CBC_Regression (Upper Bound),105,637,195,0.0,0.0,0.0,0.0,100.0

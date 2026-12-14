@@ -1,0 +1,18 @@
+{
+  "n_track1_cohorts": 16,
+  "n_track2_cohorts": 13,
+  "n_hc_anchored_eligible": 8,
+  "hc_anchored_studies": [
+    "GSE122737",
+    "GSE137338",
+    "GSE207751",
+    "GSE26049",
+    "GSE313156",
+    "GSE54644",
+    "GSE61629",
+    "GSE69683"
+  ],
+  "common_genes_hc_eligible": 11008,
+  "common_genes_all_track1": 563,
+  "common_genes_hc_and_track2": 6901
+}

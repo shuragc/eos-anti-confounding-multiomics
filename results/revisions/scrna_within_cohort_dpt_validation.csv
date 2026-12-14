@@ -1,0 +1,16 @@
+study_id,arm_scope,n_cells_dpt,signature,spearman_rho_vs_within_DPT,p_value
+GSE120221,['reference_bm'],2980,BM_StageI_II_Imm,-0.117,1.5003993800803266e-10
+GSE120221,['reference_bm'],2980,BM_StageIV_Mat,0.2536,6.14615877825893e-45
+GSE120221,['reference_bm'],2980,Module_C_BM_Immature,0.4199,1.2277343138309726e-127
+GSE120221,['reference_bm'],2980,Module_B_Clonal_TK,0.2557,1.0309653899392602e-45
+GSE120221,['reference_bm'],2980,Module_A_Reactive,-0.2825,8.16464901756906e-56
+GSE222830,['neoplastic'],3000,BM_StageI_II_Imm,-0.2942,5.521016943072525e-61
+GSE222830,['neoplastic'],3000,BM_StageIV_Mat,0.0786,1.6361878439136222e-05
+GSE222830,['neoplastic'],3000,Module_C_BM_Immature,-0.1377,3.5406261031443537e-14
+GSE222830,['neoplastic'],3000,Module_B_Clonal_TK,-0.065,0.00036896533685499736
+GSE222830,['neoplastic'],3000,Module_A_Reactive,-0.2652,1.8453007203486763e-49
+GSE249445,"['neoplastic', 'healthy']",3000,BM_StageI_II_Imm,-0.0626,0.0006061796814522423
+GSE249445,"['neoplastic', 'healthy']",3000,BM_StageIV_Mat,-0.0325,0.0747042250656472
+GSE249445,"['neoplastic', 'healthy']",3000,Module_C_BM_Immature,-0.2291,4.995107166350861e-37
+GSE249445,"['neoplastic', 'healthy']",3000,Module_B_Clonal_TK,-0.0394,0.030779346986496408
+GSE249445,"['neoplastic', 'healthy']",3000,Module_A_Reactive,-0.3966,1.4767997993470075e-113

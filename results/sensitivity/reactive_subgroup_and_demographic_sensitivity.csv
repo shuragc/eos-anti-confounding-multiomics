@@ -1,0 +1,58 @@
+cohort,mode,stratification,subgroup,n,mean_P_Neo_primary,mean_P_kTSP,specificity_at_0.5,AUROC_vs_Neoplastic
+GSE69683,Strict_Nested_LOCO_M2,Asthma_Severity_Smoking,"Moderate asthma, non-smoking",77,0.0957,0.0565,1.0,0.8996
+GSE69683,Strict_Nested_LOCO_M2,Asthma_Severity_Smoking,"Severe asthma, non-smoking",246,0.1301,0.139,0.9756,0.8871
+GSE69683,Strict_Nested_LOCO_M2,Asthma_Severity_Smoking,"Severe asthma, smoking",88,0.1428,0.1229,0.9773,0.8812
+GSE69683,Strict_Nested_LOCO_M2,Sex,female,241,0.1307,0.1178,0.9751,0.886
+GSE69683,Strict_Nested_LOCO_M2,Sex,male,170,0.1202,0.1232,0.9882,0.8912
+GSE69683,Strict_Nested_LOCO_M2,Race,arabic_north_heritage,5,0.0609,0.0501,1.0,0.9149
+GSE69683,Strict_Nested_LOCO_M2,Race,black_african,12,0.078,0.0601,1.0,0.9081
+GSE69683,Strict_Nested_LOCO_M2,Race,multiple_races,5,0.1075,0.1504,1.0,0.8882
+GSE69683,Strict_Nested_LOCO_M2,Race,other,5,0.1046,0.1424,1.0,0.8974
+GSE69683,Strict_Nested_LOCO_M2,Race,south_asian,9,0.1357,0.1388,1.0,0.8815
+GSE69683,Strict_Nested_LOCO_M2,Race,white_caucasian,371,0.129,0.1231,0.9784,0.8873
+GSE207751,Strict_Nested_LOCO_M2,Asthma_Severity,moderate_asthma,19,0.0509,0.2013,0.9474,0.952
+GSE207751,Strict_Nested_LOCO_M2,Asthma_Severity,severe_asthma,23,0.261,0.2383,0.7826,0.8513
+GSE207751,Strict_Nested_LOCO_M2,Sex,female,28,0.1585,0.2166,0.8571,0.9055
+GSE207751,Strict_Nested_LOCO_M2,Sex,male,14,0.1809,0.2315,0.8571,0.8795
+GSE313156,Strict_Nested_LOCO_M2,Schistosoma_Kinetics,Week 12,21,0.1669,0.2982,0.8571,0.8857
+GSE313156,Strict_Nested_LOCO_M2,Schistosoma_Kinetics,Week 16,21,0.0785,0.2821,1.0,0.9306
+GSE313156,Strict_Nested_LOCO_M2,Schistosoma_Kinetics,Week 20,20,0.0432,0.3099,1.0,0.9374
+GSE313156,Strict_Nested_LOCO_M2,Schistosoma_Kinetics,Week 4,23,0.2352,0.3139,0.7826,0.8644
+GSE313156,Strict_Nested_LOCO_M2,Schistosoma_Kinetics,Week 8,29,0.1416,0.2864,0.8621,0.9086
+GSE313156,Strict_Nested_LOCO_M2,Sex,female,75,0.1661,0.3049,0.8667,0.8901
+GSE313156,Strict_Nested_LOCO_M2,Sex,male,39,0.0789,0.2831,0.9487,0.9324
+GSE137338,Strict_Nested_LOCO_M2,Sex,F,25,0.0333,0.1808,1.0,0.9497
+GSE137338,Strict_Nested_LOCO_M2,Sex,M,24,0.0304,0.2277,1.0,0.965
+GSE123750,Frozen_Blind_External_kTSP,Pediatric_Disease,mild/moderate asthma,37,0.0255,0.0255,1.0,1.0
+GSE123750,Frozen_Blind_External_kTSP,Pediatric_Disease,mild/moderate wheeze,42,0.0143,0.0143,1.0,1.0
+GSE123750,Frozen_Blind_External_kTSP,Pediatric_Disease,severe asthma,75,0.0386,0.0386,1.0,0.9998
+GSE123750,Frozen_Blind_External_kTSP,Pediatric_Disease,severe wheeze,62,0.0205,0.0205,1.0,1.0
+GSE123750,Frozen_Blind_External_kTSP,Pediatric_AgeGroup,pre-school age,104,0.018,0.018,1.0,1.0
+GSE123750,Frozen_Blind_External_kTSP,Pediatric_AgeGroup,school age,112,0.0343,0.0343,1.0,0.9998
+GSE148725,Frozen_Blind_External_kTSP,Benralizumab_Timepoint,post_benralizumab_4m,41,0.1738,0.1738,1.0,0.9665
+GSE148725,Frozen_Blind_External_kTSP,Benralizumab_Timepoint,pre_benralizumab_0m,41,0.1718,0.1718,1.0,0.9673
+GSE148725,Frozen_Blind_External_kTSP,act_responder,post_benralizumab_4m_no,11,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,act_responder,post_benralizumab_4m_yes,30,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,act_responder,pre_benralizumab_0m_no,11,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,act_responder,pre_benralizumab_0m_yes,30,0.171,0.171,1.0,
+GSE148725,Frozen_Blind_External_kTSP,fev1_responder,post_benralizumab_4m_no,25,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,fev1_responder,post_benralizumab_4m_yes,16,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,fev1_responder,pre_benralizumab_0m_no,25,0.1705,0.1705,1.0,
+GSE148725,Frozen_Blind_External_kTSP,fev1_responder,pre_benralizumab_0m_yes,16,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,gete_responder,post_benralizumab_4m_no,12,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,gete_responder,post_benralizumab_4m_yes,29,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,gete_responder,pre_benralizumab_0m_no,12,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,gete_responder,pre_benralizumab_0m_yes,29,0.1709,0.1709,1.0,
+GSE148725,Frozen_Blind_External_kTSP,ae_responder,post_benralizumab_4m_no,11,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,ae_responder,post_benralizumab_4m_yes,30,0.1738,0.1738,1.0,
+GSE148725,Frozen_Blind_External_kTSP,ae_responder,pre_benralizumab_0m_no,11,0.1661,0.1661,1.0,
+GSE148725,Frozen_Blind_External_kTSP,ae_responder,pre_benralizumab_0m_yes,30,0.1738,0.1738,1.0,
+GSE334345,Frozen_Blind_External_kTSP,Mepolizumab_Timepoint,Baseline,14,0.1722,0.1722,1.0,0.9664
+GSE334345,Frozen_Blind_External_kTSP,Mepolizumab_Timepoint,Week_12,13,0.1459,0.1459,1.0,0.9759
+GSE334345,Frozen_Blind_External_kTSP,Mepolizumab_Timepoint,Week_4,12,0.1964,0.1964,1.0,0.9618
+GSE334345,Frozen_Blind_External_kTSP,Mepolizumab_Timepoint,Week_8,13,0.1446,0.1446,1.0,0.9835
+GSE325135,Frozen_Blind_External_kTSP,Vasculitis_Subtype,EGPA,2,0.2024,0.2024,1.0,
+GSE325135,Frozen_Blind_External_kTSP,Vasculitis_Subtype,GCA,10,0.3111,0.3111,0.9,
+GSE325135,Frozen_Blind_External_kTSP,Vasculitis_Subtype,GPA,4,0.2469,0.2469,1.0,
+GSE325135,Frozen_Blind_External_kTSP,Vasculitis_Subtype,HC,11,0.1443,0.1443,1.0,
+GSE325135,Frozen_Blind_External_kTSP,Vasculitis_Subtype,MPA,6,0.2981,0.2981,1.0,

@@ -1,0 +1,12 @@
+study_id,true_arm,platform,compartment,n_active_disease,n_matched_hc,n_hgnc_genes,coverage_M2_30gene_pct,coverage_Rank_50gene_pct,coverage_kTSP_24gene_pct,qc_excluded_truncated,qc_note
+GSE207751,reactive,rnaseq,whole_blood,42,14,43058,100.0,100.0,100.0,False,PASS (Full Transcriptome)
+GSE313156,reactive,rnaseq,whole_blood,114,30,42815,100.0,100.0,100.0,False,PASS (Full Transcriptome)
+GSE137338,reactive,rnaseq,whole_blood,49,18,29939,100.0,100.0,100.0,False,PASS (Full Transcriptome)
+GSE325135,reactive,rnaseq,whole_blood,22,11,44606,100.0,100.0,100.0,False,PASS (Full Transcriptome)
+GSE160369,reactive,rnaseq,pbmc,5,5,11541,90.0,92.0,95.8,False,PASS (Full Transcriptome)
+GSE334345,reactive,rnaseq,whole_blood,14,0,58670,100.0,100.0,100.0,False,PASS (Full Transcriptome)
+GSE148725,reactive,rnaseq,whole_blood_truncated_1246g,41,0,1246,6.7,4.0,4.2,True,"EXCLUDED: truncated 1,246-gene matrix causes artificial fillna(0) artifact"
+GSE300470,neoplastic,rnaseq,pb_mnc,358,0,56603,100.0,100.0,100.0,False,PASS (Full Transcriptome)
+GSE254098,neoplastic,rnaseq,bm_pb_leukemia,7,0,24850,100.0,100.0,100.0,False,PASS (Full Transcriptome)
+GSE123750,reactive,microarray,whole_blood,216,0,21593,100.0,100.0,100.0,False,PASS (Full Transcriptome)
+GSE159514,neoplastic,microarray,granulocytes,114,0,19440,93.3,96.0,95.8,False,PASS (Full Transcriptome)

@@ -1,0 +1,635 @@
+{
+  "harmony_integration_benchmark": {
+    "n_cells_integrated": 3500,
+    "n_batches": 7,
+    "Unintegrated_iLISI": 1.0,
+    "Harmony_iLISI": 1.791,
+    "iLISI_fold_gain": 1.79,
+    "Unintegrated_BatchASW_1minusAbs": 0.7979,
+    "Harmony_BatchASW_1minusAbs": 0.986,
+    "Unintegrated_DPT_vs_StageIVminusI_rho": 0.5453,
+    "Harmony_DPT_vs_StageIVminusI_rho": 0.3148,
+    "Harmony_DPT_vs_ModuleC_rho": -0.3183
+  },
+  "within_cohort_dpt_validation": [
+    {
+      "study_id": "GSE120221",
+      "arm_scope": "['reference_bm']",
+      "n_cells_dpt": 2980,
+      "signature": "BM_StageI_II_Imm",
+      "spearman_rho_vs_within_DPT": -0.117,
+      "p_value": 1.5003993800803266e-10
+    },
+    {
+      "study_id": "GSE120221",
+      "arm_scope": "['reference_bm']",
+      "n_cells_dpt": 2980,
+      "signature": "BM_StageIV_Mat",
+      "spearman_rho_vs_within_DPT": 0.2536,
+      "p_value": 6.14615877825893e-45
+    },
+    {
+      "study_id": "GSE120221",
+      "arm_scope": "['reference_bm']",
+      "n_cells_dpt": 2980,
+      "signature": "Module_C_BM_Immature",
+      "spearman_rho_vs_within_DPT": 0.4199,
+      "p_value": 1.2277343138309726e-127
+    },
+    {
+      "study_id": "GSE120221",
+      "arm_scope": "['reference_bm']",
+      "n_cells_dpt": 2980,
+      "signature": "Module_B_Clonal_TK",
+      "spearman_rho_vs_within_DPT": 0.2557,
+      "p_value": 1.0309653899392602e-45
+    },
+    {
+      "study_id": "GSE120221",
+      "arm_scope": "['reference_bm']",
+      "n_cells_dpt": 2980,
+      "signature": "Module_A_Reactive",
+      "spearman_rho_vs_within_DPT": -0.2825,
+      "p_value": 8.16464901756906e-56
+    },
+    {
+      "study_id": "GSE222830",
+      "arm_scope": "['neoplastic']",
+      "n_cells_dpt": 3000,
+      "signature": "BM_StageI_II_Imm",
+      "spearman_rho_vs_within_DPT": -0.2942,
+      "p_value": 5.521016943072525e-61
+    },
+    {
+      "study_id": "GSE222830",
+      "arm_scope": "['neoplastic']",
+      "n_cells_dpt": 3000,
+      "signature": "BM_StageIV_Mat",
+      "spearman_rho_vs_within_DPT": 0.0786,
+      "p_value": 1.6361878439136222e-05
+    },
+    {
+      "study_id": "GSE222830",
+      "arm_scope": "['neoplastic']",
+      "n_cells_dpt": 3000,
+      "signature": "Module_C_BM_Immature",
+      "spearman_rho_vs_within_DPT": -0.1377,
+      "p_value": 3.5406261031443537e-14
+    },
+    {
+      "study_id": "GSE222830",
+      "arm_scope": "['neoplastic']",
+      "n_cells_dpt": 3000,
+      "signature": "Module_B_Clonal_TK",
+      "spearman_rho_vs_within_DPT": -0.065,
+      "p_value": 0.00036896533685499736
+    },
+    {
+      "study_id": "GSE222830",
+      "arm_scope": "['neoplastic']",
+      "n_cells_dpt": 3000,
+      "signature": "Module_A_Reactive",
+      "spearman_rho_vs_within_DPT": -0.2652,
+      "p_value": 1.8453007203486763e-49
+    },
+    {
+      "study_id": "GSE249445",
+      "arm_scope": "['neoplastic', 'healthy']",
+      "n_cells_dpt": 3000,
+      "signature": "BM_StageI_II_Imm",
+      "spearman_rho_vs_within_DPT": -0.0626,
+      "p_value": 0.0006061796814522423
+    },
+    {
+      "study_id": "GSE249445",
+      "arm_scope": "['neoplastic', 'healthy']",
+      "n_cells_dpt": 3000,
+      "signature": "BM_StageIV_Mat",
+      "spearman_rho_vs_within_DPT": -0.0325,
+      "p_value": 0.0747042250656472
+    },
+    {
+      "study_id": "GSE249445",
+      "arm_scope": "['neoplastic', 'healthy']",
+      "n_cells_dpt": 3000,
+      "signature": "Module_C_BM_Immature",
+      "spearman_rho_vs_within_DPT": -0.2291,
+      "p_value": 4.995107166350861e-37
+    },
+    {
+      "study_id": "GSE249445",
+      "arm_scope": "['neoplastic', 'healthy']",
+      "n_cells_dpt": 3000,
+      "signature": "Module_B_Clonal_TK",
+      "spearman_rho_vs_within_DPT": -0.0394,
+      "p_value": 0.030779346986496408
+    },
+    {
+      "study_id": "GSE249445",
+      "arm_scope": "['neoplastic', 'healthy']",
+      "n_cells_dpt": 3000,
+      "signature": "Module_A_Reactive",
+      "spearman_rho_vs_within_DPT": -0.3966,
+      "p_value": 1.4767997993470075e-113
+    }
+  ],
+  "signed_ulm_tf_concordance_pct": {
+    "Raw_scRNA": 45.8,
+    "HC_Anchored_scRNA": 70.8
+  },
+  "permutation_lr_summary": {
+    "n_tested": 3356,
+    "n_significant_fdr05": 1773
+  },
+  "deduplicated_transfer_tiers": [
+    {
+      "Validation_Tier": "T1_Strict_SameStudy_HC_AllUniqueBaseline (n=22: 7 Neo, 15 Reac)",
+      "Model": "Frozen M2-XGBoost",
+      "n_total": 22,
+      "n_unique_neo_patients": 7,
+      "n_unique_reac_patients": 15,
+      "AUROC": 0.981,
+      "AUROC_95CI": "[0.920, 1.000]",
+      "AUPRC": 0.9617,
+      "Sens_at_0.5": 0.0,
+      "Spec_at_0.5": 1.0,
+      "Brier_Score": 0.2554,
+      "MeanP_Neo": 0.1092,
+      "MeanP_Reac": 0.0053,
+      "Oracle_Youden_Cutoff": 0.0101,
+      "BalAcc_at_Youden": 0.9667
+    },
+    {
+      "Validation_Tier": "T1_Strict_SameStudy_HC_AllUniqueBaseline (n=22: 7 Neo, 15 Reac)",
+      "Model": "Frozen M2-ElasticNet",
+      "n_total": 22,
+      "n_unique_neo_patients": 7,
+      "n_unique_reac_patients": 15,
+      "AUROC": 0.7762,
+      "AUROC_95CI": "[0.518, 1.000]",
+      "AUPRC": 0.7547,
+      "Sens_at_0.5": 0.0,
+      "Spec_at_0.5": 1.0,
+      "Brier_Score": 0.2657,
+      "MeanP_Neo": 0.0987,
+      "MeanP_Reac": 0.0119,
+      "Oracle_Youden_Cutoff": 0.0464,
+      "BalAcc_at_Youden": 0.7857
+    },
+    {
+      "Validation_Tier": "T2_Strict_SameStudy_HC_WholeWBCBaseline (n=20: 5 Neo, 15 Reac)",
+      "Model": "Frozen M2-XGBoost",
+      "n_total": 20,
+      "n_unique_neo_patients": 5,
+      "n_unique_reac_patients": 15,
+      "AUROC": 0.9867,
+      "AUROC_95CI": "[0.917, 1.000]",
+      "AUPRC": 0.9667,
+      "Sens_at_0.5": 0.0,
+      "Spec_at_0.5": 1.0,
+      "Brier_Score": 0.189,
+      "MeanP_Neo": 0.1361,
+      "MeanP_Reac": 0.0053,
+      "Oracle_Youden_Cutoff": 0.0101,
+      "BalAcc_at_Youden": 0.9667
+    },
+    {
+      "Validation_Tier": "T2_Strict_SameStudy_HC_WholeWBCBaseline (n=20: 5 Neo, 15 Reac)",
+      "Model": "Frozen M2-ElasticNet",
+      "n_total": 20,
+      "n_unique_neo_patients": 5,
+      "n_unique_reac_patients": 15,
+      "AUROC": 0.88,
+      "AUROC_95CI": "[0.604, 1.000]",
+      "AUPRC": 0.8714,
+      "Sens_at_0.5": 0.0,
+      "Spec_at_0.5": 1.0,
+      "Brier_Score": 0.194,
+      "MeanP_Neo": 0.1347,
+      "MeanP_Reac": 0.0119,
+      "Oracle_Youden_Cutoff": 0.0464,
+      "BalAcc_at_Youden": 0.9
+    },
+    {
+      "Validation_Tier": "T3_AllUniqueBaseline_InclCrossStudySM_BM (n=25: 10 Neo, 15 Reac)",
+      "Model": "Frozen M2-XGBoost",
+      "n_total": 25,
+      "n_unique_neo_patients": 10,
+      "n_unique_reac_patients": 15,
+      "AUROC": 0.98,
+      "AUROC_95CI": "[0.912, 1.000]",
+      "AUPRC": 0.9698,
+      "Sens_at_0.5": 0.0,
+      "Spec_at_0.5": 1.0,
+      "Brier_Score": 0.3286,
+      "MeanP_Neo": 0.0975,
+      "MeanP_Reac": 0.0053,
+      "Oracle_Youden_Cutoff": 0.0101,
+      "BalAcc_at_Youden": 0.9667
+    },
+    {
+      "Validation_Tier": "T3_AllUniqueBaseline_InclCrossStudySM_BM (n=25: 10 Neo, 15 Reac)",
+      "Model": "Frozen M2-ElasticNet",
+      "n_total": 25,
+      "n_unique_neo_patients": 10,
+      "n_unique_reac_patients": 15,
+      "AUROC": 0.8433,
+      "AUROC_95CI": "[0.638, 1.000]",
+      "AUPRC": 0.8589,
+      "Sens_at_0.5": 0.2,
+      "Spec_at_0.5": 1.0,
+      "Brier_Score": 0.2497,
+      "MeanP_Neo": 0.2675,
+      "MeanP_Reac": 0.0119,
+      "Oracle_Youden_Cutoff": 0.0464,
+      "BalAcc_at_Youden": 0.85
+    },
+    {
+      "Validation_Tier": "T4_WholeWBC_BM_Baseline_InclCrossStudySM (n=23: 8 Neo, 15 Reac)",
+      "Model": "Frozen M2-XGBoost",
+      "n_total": 23,
+      "n_unique_neo_patients": 8,
+      "n_unique_reac_patients": 15,
+      "AUROC": 0.9833,
+      "AUROC_95CI": "[0.921, 1.000]",
+      "AUPRC": 0.9705,
+      "Sens_at_0.5": 0.0,
+      "Spec_at_0.5": 1.0,
+      "Brier_Score": 0.2773,
+      "MeanP_Neo": 0.1114,
+      "MeanP_Reac": 0.0053,
+      "Oracle_Youden_Cutoff": 0.0101,
+      "BalAcc_at_Youden": 0.9667
+    },
+    {
+      "Validation_Tier": "T4_WholeWBC_BM_Baseline_InclCrossStudySM (n=23: 8 Neo, 15 Reac)",
+      "Model": "Frozen M2-ElasticNet",
+      "n_total": 23,
+      "n_unique_neo_patients": 8,
+      "n_unique_reac_patients": 15,
+      "AUROC": 0.925,
+      "AUROC_95CI": "[0.748, 1.000]",
+      "AUPRC": 0.9338,
+      "Sens_at_0.5": 0.25,
+      "Spec_at_0.5": 1.0,
+      "Brier_Score": 0.186,
+      "MeanP_Neo": 0.3322,
+      "MeanP_Reac": 0.0119,
+      "Oracle_Youden_Cutoff": 0.0464,
+      "BalAcc_at_Youden": 0.9375
+    }
+  ],
+  "transparent_unanchored_negative_audit": {
+    "unanchored_cell_level_All_Cells": {
+      "n_neoplastic_cells": 2853,
+      "n_reactive_cells": 5887,
+      "mean_neoplastic_index": -0.0347,
+      "mean_reactive_index": -0.0187,
+      "delta": -0.016,
+      "rank_biserial_r": -0.2198,
+      "mannwhitney_p": 1.0
+    },
+    "unanchored_cell_level_Putative_Eos": {
+      "n_neoplastic_cells": 272,
+      "n_reactive_cells": 1735,
+      "mean_neoplastic_index": -0.0216,
+      "mean_reactive_index": -0.0133,
+      "delta": -0.0083,
+      "rank_biserial_r": -0.1678,
+      "mannwhitney_p": 0.9999958276748657
+    },
+    "unanchored_pseudobulk_AUROCs": {
+      "n_reactive_donors": 25,
+      "n_neoplastic_donors": 18,
+      "prob_Frozen_RankENet_AUROC": 0.24,
+      "prob_Frozen_RankENet_AUPRC": 0.3179,
+      "prob_Frozen_RankXGB_AUROC": 0.1133,
+      "prob_Frozen_RankXGB_AUPRC": 0.3588,
+      "prob_Frozen_kTSP_AUROC": 0.2722,
+      "prob_Frozen_kTSP_AUPRC": 0.4,
+      "pb_Net_Module_Score_AUROC": 0.2333,
+      "pb_Net_Module_Score_AUPRC": 0.3161
+    },
+    "root_cause_compartment_sparsity_mismatch": {
+      "reactive_median_pct_putative_eos": 78.12,
+      "neoplastic_median_pct_putative_eos": 6.75,
+      "reactive_median_genes_per_cell": 565.0,
+      "neoplastic_median_genes_per_cell": 1756.2,
+      "explanation": "Unanchored cell-level UCell (delta=-0.016, p=1.0) and unanchored pseudobulk transfer (AUROC=0.11-0.28) invert because 100% of HC-bearing reactive scRNA cohorts are purified blood eosinophils (low gene complexity median ~400 genes/cell, ~78-95% eosinophils), whereas neoplastic scRNA cohorts are unfractionated whole WBC/BM (high gene complexity ~1,000-1,700 genes/cell, only ~2-12% putative eosinophils). Same-study HC anchoring removes these massive baseline compartment/sparsity offsets, restoring rank discrimination (AUROC=0.89-0.97) while still exhibiting raw-probability compression (MeanP_Neo=0.09-0.14 vs MeanP_Reac=0.005) due to scRNA UMI shrinkage."
+    }
+  },
+  "noncircular_24tf_audit": {
+    "panel_description": "Curated 24-TF literature-derived signed myeloid/eosinophil regulon panel (non-circular audit stripping all Core-24 & k-TSP candidates)",
+    "total_edges_orig": 399,
+    "circular_edges_stripped": 15,
+    "pearson_r_orig_vs_noncirc_bulk": 0.9646,
+    "bulk_sign_preserved_n": 23,
+    "concordant_noncirc_n": 16,
+    "concordant_noncirc_pct": 66.7,
+    "attenuated_after_stripping": [
+      "STAT5B (flipped to -0.175, P=0.064)",
+      "JUN (+0.046, P=0.778)",
+      "ATF3 (+0.045, P=0.368)"
+    ],
+    "gata1_discordance_note": "GATA1 remains clonal-up in bulk MPN (+0.691, FDR=4.7e-13; driven by erythroid-megakaryocytic expansion) but reactive-up in HC-anchored scRNA (-0.474; higher eosinophil purity in asthma vs AdvSM/CMML WBCs)."
+  },
+  "differential_lr_audit": {
+    "n_unique_sig_celltype_lr_axes": 525,
+    "direction_counts": {
+      "Shared_or_Balanced": 349,
+      "Reactive_Enriched": 99,
+      "Neoplastic_Enriched": 77
+    },
+    "top_neoplastic_diff": [
+      {
+        "sender": "Mast_Baso",
+        "receiver": "Monocyte_Mac",
+        "pair": "CCL3 -> CCR1",
+        "delta_neo_minus_rea": 0.5948,
+        "min_q_neo": 0.00396
+      },
+      {
+        "sender": "Eosinophil",
+        "receiver": "HSPC_Progenitor",
+        "pair": "MIF -> CD74+CXCR4",
+        "delta_neo_minus_rea": 0.434,
+        "min_q_neo": 0.00396
+      },
+      {
+        "sender": "Monocyte_Mac",
+        "receiver": "B_Plasma",
+        "pair": "CXCL12 -> CXCR4",
+        "delta_neo_minus_rea": 0.4212,
+        "min_q_neo": 0.00396
+      },
+      {
+        "sender": "Monocyte_Mac",
+        "receiver": "HSPC_Progenitor",
+        "pair": "CXCL12 -> CXCR4",
+        "delta_neo_minus_rea": 0.4208,
+        "min_q_neo": 0.00396
+      },
+      {
+        "sender": "Erythroid_Mk",
+        "receiver": "Mast_Baso",
+        "pair": "LGALS9 -> CD44",
+        "delta_neo_minus_rea": 0.4008,
+        "min_q_neo": 0.00396
+      },
+      {
+        "sender": "Monocyte_Mac",
+        "receiver": "T_NK_Cell",
+        "pair": "CXCL12 -> CXCR4",
+        "delta_neo_minus_rea": 0.3946,
+        "min_q_neo": 0.00396
+      },
+      {
+        "sender": "T_NK_Cell",
+        "receiver": "Monocyte_Mac",
+        "pair": "CCL5 -> CCR1",
+        "delta_neo_minus_rea": 0.3937,
+        "min_q_neo": 0.00396
+      },
+      {
+        "sender": "Monocyte_Mac",
+        "receiver": "Eosinophil",
+        "pair": "CXCL12 -> CXCR4",
+        "delta_neo_minus_rea": 0.3912,
+        "min_q_neo": 0.00396
+      }
+    ],
+    "top_reactive_diff": [
+      {
+        "sender": "T_NK_Cell",
+        "receiver": "Monocyte_Mac",
+        "pair": "CSF1 -> CSF1R",
+        "delta_neo_minus_rea": -0.6645,
+        "min_q_rea": 0.00307
+      },
+      {
+        "sender": "B_Plasma",
+        "receiver": "Neutrophil_Gran",
+        "pair": "TNF -> TNFRSF1A",
+        "delta_neo_minus_rea": -0.622,
+        "min_q_rea": 0.00307
+      },
+      {
+        "sender": "T_NK_Cell",
+        "receiver": "B_Plasma",
+        "pair": "CCL5 -> CCR1",
+        "delta_neo_minus_rea": -0.6172,
+        "min_q_rea": 0.00307
+      },
+      {
+        "sender": "Neutrophil_Gran",
+        "receiver": "Monocyte_Mac",
+        "pair": "IL1B -> IL1R1",
+        "delta_neo_minus_rea": -0.563,
+        "min_q_rea": 0.00307
+      },
+      {
+        "sender": "B_Plasma",
+        "receiver": "Neutrophil_Gran",
+        "pair": "TNF -> TNFRSF1B",
+        "delta_neo_minus_rea": -0.5542,
+        "min_q_rea": 0.00307
+      },
+      {
+        "sender": "Neutrophil_Gran",
+        "receiver": "Neutrophil_Gran",
+        "pair": "IL1B -> IL1R1",
+        "delta_neo_minus_rea": -0.5254,
+        "min_q_rea": 0.00307
+      },
+      {
+        "sender": "B_Plasma",
+        "receiver": "Monocyte_Mac",
+        "pair": "TNF -> TNFRSF1A",
+        "delta_neo_minus_rea": -0.518,
+        "min_q_rea": 0.00307
+      },
+      {
+        "sender": "Neutrophil_Gran",
+        "receiver": "Neutrophil_Gran",
+        "pair": "CXCL8 -> CXCR1",
+        "delta_neo_minus_rea": -0.5137,
+        "min_q_rea": 0.00307
+      }
+    ],
+    "annotation_caveat": "Cell types were assigned via argmax marker scoring without external reference-atlas confidence gating (so reactive blood contains some HSPC-like argmax assignments); shared MIF->CD74 signaling is active on both arms and separated from true differential clonal (CCL3->CCR1, CXCL12->CXCR4, CSF2->CSF2RA+CSF2RB) and reactive (IL1B->IL1R1, TNF->TNFRSF1A/B, CXCL8->CXCR1) axes."
+  },
+  "lopo_recalibration_audit": {
+    "lopo_metrics": [
+      {
+        "Validation_Tier": "T1_Strict_SameStudy_HC_AllUniqueBaseline (n=22: 7 Neo, 15 Reac)",
+        "Model": "Frozen M2-XGBoost",
+        "n_total": 22,
+        "n_unique_neo_patients": 7,
+        "n_unique_reac_patients": 15,
+        "AUROC": 0.981,
+        "AUROC_95CI": "[0.920, 1.000]",
+        "AUPRC": 0.9617,
+        "Sens_at_0.5": 0.0,
+        "Spec_at_0.5": 1.0,
+        "Brier_Score": 0.2554,
+        "MeanP_Neo": 0.1092,
+        "MeanP_Reac": 0.0053,
+        "Oracle_Youden_Cutoff": 0.0101,
+        "BalAcc_at_Youden": 0.9667,
+        "LOPO_Median_Cutoff": 0.0101,
+        "LOPO_Sens": 0.8571,
+        "LOPO_Spec": 0.9333,
+        "LOPO_BalAcc": 0.8952
+      },
+      {
+        "Validation_Tier": "T1_Strict_SameStudy_HC_AllUniqueBaseline (n=22: 7 Neo, 15 Reac)",
+        "Model": "Frozen M2-ElasticNet",
+        "n_total": 22,
+        "n_unique_neo_patients": 7,
+        "n_unique_reac_patients": 15,
+        "AUROC": 0.7762,
+        "AUROC_95CI": "[0.518, 1.000]",
+        "AUPRC": 0.7547,
+        "Sens_at_0.5": 0.0,
+        "Spec_at_0.5": 1.0,
+        "Brier_Score": 0.2657,
+        "MeanP_Neo": 0.0987,
+        "MeanP_Reac": 0.0119,
+        "Oracle_Youden_Cutoff": 0.0464,
+        "BalAcc_at_Youden": 0.7857,
+        "LOPO_Median_Cutoff": 0.0464,
+        "LOPO_Sens": 0.4286,
+        "LOPO_Spec": 1.0,
+        "LOPO_BalAcc": 0.7143
+      },
+      {
+        "Validation_Tier": "T2_Strict_SameStudy_HC_WholeWBCBaseline (n=20: 5 Neo, 15 Reac)",
+        "Model": "Frozen M2-XGBoost",
+        "n_total": 20,
+        "n_unique_neo_patients": 5,
+        "n_unique_reac_patients": 15,
+        "AUROC": 0.9867,
+        "AUROC_95CI": "[0.917, 1.000]",
+        "AUPRC": 0.9667,
+        "Sens_at_0.5": 0.0,
+        "Spec_at_0.5": 1.0,
+        "Brier_Score": 0.189,
+        "MeanP_Neo": 0.1361,
+        "MeanP_Reac": 0.0053,
+        "Oracle_Youden_Cutoff": 0.0101,
+        "BalAcc_at_Youden": 0.9667,
+        "LOPO_Median_Cutoff": 0.0101,
+        "LOPO_Sens": 0.8,
+        "LOPO_Spec": 0.9333,
+        "LOPO_BalAcc": 0.8667
+      },
+      {
+        "Validation_Tier": "T2_Strict_SameStudy_HC_WholeWBCBaseline (n=20: 5 Neo, 15 Reac)",
+        "Model": "Frozen M2-ElasticNet",
+        "n_total": 20,
+        "n_unique_neo_patients": 5,
+        "n_unique_reac_patients": 15,
+        "AUROC": 0.88,
+        "AUROC_95CI": "[0.604, 1.000]",
+        "AUPRC": 0.8714,
+        "Sens_at_0.5": 0.0,
+        "Spec_at_0.5": 1.0,
+        "Brier_Score": 0.194,
+        "MeanP_Neo": 0.1347,
+        "MeanP_Reac": 0.0119,
+        "Oracle_Youden_Cutoff": 0.0464,
+        "BalAcc_at_Youden": 0.9,
+        "LOPO_Median_Cutoff": 0.0464,
+        "LOPO_Sens": 0.6,
+        "LOPO_Spec": 1.0,
+        "LOPO_BalAcc": 0.8
+      },
+      {
+        "Validation_Tier": "T3_AllUniqueBaseline_InclCrossStudySM_BM (n=25: 10 Neo, 15 Reac)",
+        "Model": "Frozen M2-XGBoost",
+        "n_total": 25,
+        "n_unique_neo_patients": 10,
+        "n_unique_reac_patients": 15,
+        "AUROC": 0.98,
+        "AUROC_95CI": "[0.912, 1.000]",
+        "AUPRC": 0.9698,
+        "Sens_at_0.5": 0.0,
+        "Spec_at_0.5": 1.0,
+        "Brier_Score": 0.3286,
+        "MeanP_Neo": 0.0975,
+        "MeanP_Reac": 0.0053,
+        "Oracle_Youden_Cutoff": 0.0101,
+        "BalAcc_at_Youden": 0.9667,
+        "LOPO_Median_Cutoff": 0.0101,
+        "LOPO_Sens": 0.9,
+        "LOPO_Spec": 0.9333,
+        "LOPO_BalAcc": 0.9167
+      },
+      {
+        "Validation_Tier": "T3_AllUniqueBaseline_InclCrossStudySM_BM (n=25: 10 Neo, 15 Reac)",
+        "Model": "Frozen M2-ElasticNet",
+        "n_total": 25,
+        "n_unique_neo_patients": 10,
+        "n_unique_reac_patients": 15,
+        "AUROC": 0.8433,
+        "AUROC_95CI": "[0.638, 1.000]",
+        "AUPRC": 0.8589,
+        "Sens_at_0.5": 0.2,
+        "Spec_at_0.5": 1.0,
+        "Brier_Score": 0.2497,
+        "MeanP_Neo": 0.2675,
+        "MeanP_Reac": 0.0119,
+        "Oracle_Youden_Cutoff": 0.0464,
+        "BalAcc_at_Youden": 0.85,
+        "LOPO_Median_Cutoff": 0.0464,
+        "LOPO_Sens": 0.6,
+        "LOPO_Spec": 1.0,
+        "LOPO_BalAcc": 0.8
+      },
+      {
+        "Validation_Tier": "T4_WholeWBC_BM_Baseline_InclCrossStudySM (n=23: 8 Neo, 15 Reac)",
+        "Model": "Frozen M2-XGBoost",
+        "n_total": 23,
+        "n_unique_neo_patients": 8,
+        "n_unique_reac_patients": 15,
+        "AUROC": 0.9833,
+        "AUROC_95CI": "[0.921, 1.000]",
+        "AUPRC": 0.9705,
+        "Sens_at_0.5": 0.0,
+        "Spec_at_0.5": 1.0,
+        "Brier_Score": 0.2773,
+        "MeanP_Neo": 0.1114,
+        "MeanP_Reac": 0.0053,
+        "Oracle_Youden_Cutoff": 0.0101,
+        "BalAcc_at_Youden": 0.9667,
+        "LOPO_Median_Cutoff": 0.0101,
+        "LOPO_Sens": 0.875,
+        "LOPO_Spec": 0.9333,
+        "LOPO_BalAcc": 0.9042
+      },
+      {
+        "Validation_Tier": "T4_WholeWBC_BM_Baseline_InclCrossStudySM (n=23: 8 Neo, 15 Reac)",
+        "Model": "Frozen M2-ElasticNet",
+        "n_total": 23,
+        "n_unique_neo_patients": 8,
+        "n_unique_reac_patients": 15,
+        "AUROC": 0.925,
+        "AUROC_95CI": "[0.748, 1.000]",
+        "AUPRC": 0.9338,
+        "Sens_at_0.5": 0.25,
+        "Spec_at_0.5": 1.0,
+        "Brier_Score": 0.186,
+        "MeanP_Neo": 0.3322,
+        "MeanP_Reac": 0.0119,
+        "Oracle_Youden_Cutoff": 0.0464,
+        "BalAcc_at_Youden": 0.9375,
+        "LOPO_Median_Cutoff": 0.0464,
+        "LOPO_Sens": 0.75,
+        "LOPO_Spec": 1.0,
+        "LOPO_BalAcc": 0.875
+      }
+    ],
+    "emtab14010_3rd_donor_sensitivity": "Including the 3rd E-MTAB-14010 asthma donor (FJD-19-06-22, P_XGB=0.0016; n=23) yields AUROC=0.9821.",
+    "compartment_coupling_disclosure": "In same-study HC Tiers T1/T2, all neoplastic baseline donors originate from one study (GSE249445 whole-WBC/MNC, 1.3%-15.6% eosinophils) whereas reactive donors derive from purified blood eosinophils (GSE276583, E-MTAB-14010, GSE256088; up to 95.6% eosinophils), creating study/compartment coupling that necessitates prospective matched-compartment scRNA validation."
+  }
+}

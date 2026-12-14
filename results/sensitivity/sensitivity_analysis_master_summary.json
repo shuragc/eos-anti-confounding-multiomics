@@ -1,0 +1,461 @@
+{
+  "gse54644_jak2_zygosity_trend": {
+    "spearman_rho_incl_normal": 0.5388,
+    "p_incl_normal": 6.1443649809056126e-09,
+    "spearman_rho_within_mpn_0_1_2": 0.4086,
+    "p_within_mpn": 6.398372939841391e-05
+  },
+  "gse300470_prognostic": [
+    {
+      "signature": "prob_Frozen_kTSP",
+      "DIPSS_spearman_rho": 0.3377,
+      "DIPSS_p": 5.355182298278959e-11,
+      "MPN24_spearman_rho": 0.3726,
+      "MPN24_p": 3.099036835051908e-13,
+      "OS_median_split_logrank_chi2": 11.507,
+      "OS_logrank_p": 0.0006934431461148913,
+      "Mean_Transformed_AML": 0.6,
+      "Mean_NonTransformed": 0.5785,
+      "Transform_MW_p": 0.399807358547282
+    },
+    {
+      "signature": "prob_Frozen_RankENet",
+      "DIPSS_spearman_rho": -0.0042,
+      "DIPSS_p": 0.9366363161342228,
+      "MPN24_spearman_rho": 0.0163,
+      "MPN24_p": 0.7589075577727669,
+      "OS_median_split_logrank_chi2": 0.322,
+      "OS_logrank_p": 0.5706611589382865,
+      "Mean_Transformed_AML": 0.9585,
+      "Mean_NonTransformed": 0.9729,
+      "Transform_MW_p": 0.29317600871217553
+    },
+    {
+      "signature": "Module_A_Reactive",
+      "DIPSS_spearman_rho": 0.0177,
+      "DIPSS_p": 0.7388701587175339,
+      "MPN24_spearman_rho": 0.0103,
+      "MPN24_p": 0.8466355249448816,
+      "OS_median_split_logrank_chi2": 0.065,
+      "OS_logrank_p": 0.7987079097742631,
+      "Mean_Transformed_AML": 0.8599,
+      "Mean_NonTransformed": 0.8607,
+      "Transform_MW_p": 0.6097090105313556
+    },
+    {
+      "signature": "Module_B_Clonal_TK",
+      "DIPSS_spearman_rho": 0.1653,
+      "DIPSS_p": 0.001699432459137986,
+      "MPN24_spearman_rho": 0.0699,
+      "MPN24_p": 0.1867932923132031,
+      "OS_median_split_logrank_chi2": 0.075,
+      "OS_logrank_p": 0.7835259197306741,
+      "Mean_Transformed_AML": 0.8134,
+      "Mean_NonTransformed": 0.8156,
+      "Transform_MW_p": 0.12134665677068218
+    },
+    {
+      "signature": "Module_C_BM_Immature",
+      "DIPSS_spearman_rho": 0.3777,
+      "DIPSS_p": 1.385102535642579e-13,
+      "MPN24_spearman_rho": 0.4889,
+      "MPN24_p": 6.627750826888981e-23,
+      "OS_median_split_logrank_chi2": 11.826,
+      "OS_logrank_p": 0.0005842211236119486,
+      "Mean_Transformed_AML": 0.8823,
+      "Mean_NonTransformed": 0.8804,
+      "Transform_MW_p": 0.6772640503180956
+    },
+    {
+      "signature": "Net_Module_Score",
+      "DIPSS_spearman_rho": 0.262,
+      "DIPSS_p": 4.949550545234339e-07,
+      "MPN24_spearman_rho": 0.2785,
+      "MPN24_p": 8.404948026639334e-08,
+      "OS_median_split_logrank_chi2": 3.371,
+      "OS_logrank_p": 0.0663474456990388,
+      "Mean_Transformed_AML": -0.0121,
+      "Mean_NonTransformed": -0.0127,
+      "Transform_MW_p": 0.6014788394986609
+    },
+    {
+      "signature": "BM_StageI_II_Imm",
+      "DIPSS_spearman_rho": 0.4282,
+      "DIPSS_p": 2.152364159952681e-17,
+      "MPN24_spearman_rho": 0.5738,
+      "MPN24_p": 9.841995153798157e-33,
+      "OS_median_split_logrank_chi2": 14.247,
+      "OS_logrank_p": 0.00016034183028887944,
+      "Mean_Transformed_AML": 0.8173,
+      "Mean_NonTransformed": 0.8114,
+      "Transform_MW_p": 0.2007080061033909
+    }
+  ],
+  "mile_gse13159_validation": {
+    "n_total": 2096,
+    "n_myeloid": 824,
+    "n_lymphoid": 1198,
+    "n_healthy_bm": 74,
+    "AML_M4Eo_vs_HealthyBM": {
+      "prob_M2_ENet": 0.4117,
+      "prob_M2_XGB": 0.6506,
+      "prob_Frozen_kTSP": 0.0326,
+      "Net_Module_Score": 0.0975
+    },
+    "CML_vs_HealthyBM": {
+      "prob_M2_ENet": 0.6323,
+      "prob_M2_XGB": 0.5745,
+      "prob_Frozen_kTSP": 0.5862,
+      "Net_Module_Score": 0.34
+    },
+    "MDS_vs_HealthyBM": {
+      "prob_M2_ENet": 0.6647,
+      "prob_M2_XGB": 0.6855,
+      "prob_Frozen_kTSP": 0.4462,
+      "Net_Module_Score": 0.6726
+    },
+    "All_Myeloid_vs_HealthyBM": {
+      "prob_M2_ENet": 0.6214,
+      "prob_M2_XGB": 0.7062,
+      "prob_Frozen_kTSP": 0.2264,
+      "Net_Module_Score": 0.3575
+    },
+    "Myeloid_vs_Lymphoid_LineageSpecificity": {
+      "prob_M2_ENet": 0.8365,
+      "prob_M2_XGB": 0.6279,
+      "prob_Frozen_kTSP": 0.7515,
+      "Net_Module_Score": 0.8814
+    },
+    "AML_M4Eo_vs_ExternalReactiveArray_kTSP": 0.9988,
+    "CML_vs_ExternalReactiveArray_kTSP": 0.9999,
+    "Myeloid_BM_vs_PB": {
+      "n_bm": 773,
+      "n_pb": 51,
+      "BM_mean_M2_ENet": 0.068,
+      "PB_mean_M2_ENet": 0.0694,
+      "BM_mean_kTSP": 0.6751,
+      "PB_mean_kTSP": 0.6041
+    }
+  },
+  "gse111789_he_us_prednisone_sensitivity": {
+    "kTSP_0min_mean": 0.3419,
+    "kTSP_120min_mean": 0.3736,
+    "kTSP_paired_delta": 0.0317,
+    "RankENet_0min_mean": 0.7727,
+    "RankENet_120min_mean": 0.5975,
+    "GR_FKBP5_log2FC_120v0": 3.901,
+    "GR_TSC22D3_log2FC_120v0": 1.498,
+    "GR_DUSP1_log2FC_120v0": 1.382,
+    "per_patient_baseline": [
+      {
+        "patient": "Patient 1",
+        "prob_kTSP": 0.3736,
+        "prob_RankENet": 0.62,
+        "Net_Module_Score": -0.1111,
+        "BM_Stage": 3.823
+      },
+      {
+        "patient": "Patient 2",
+        "prob_kTSP": 0.3736,
+        "prob_RankENet": 0.9765,
+        "Net_Module_Score": -0.1339,
+        "BM_Stage": 3.842
+      },
+      {
+        "patient": "Patient 3",
+        "prob_kTSP": 0.2786,
+        "prob_RankENet": 0.7215,
+        "Net_Module_Score": -0.1316,
+        "BM_Stage": 3.834
+      }
+    ]
+  },
+  "gse65239_eos_count_independence": {
+    "n": 17,
+    "eos_range_mm3": [
+      130.0,
+      8050.0
+    ],
+    "kTSP_spearman_rho": 0.1038,
+    "kTSP_p": 0.6917379311175045,
+    "NetMod_spearman_rho": 0.2771,
+    "NetMod_p": 0.28153596858986496
+  },
+  "gse122737_eos_count_independence": {
+    "n": 31,
+    "spearman_rho": -0.1544,
+    "p": 0.4069486577814779
+  },
+  "gse300470_multivariable_cox": {
+    "c_indices": {
+      "Univar_ModuleC_perSD": 0.5993,
+      "Univar_ModuleC_HighVsLow": 0.5697,
+      "Univar_kTSP_perSD": 0.5857,
+      "Univar_kTSP_HighVsLow": 0.5714,
+      "Clinical_Base_DIPSS_Age_Sex": 0.6863,
+      "Multivar_ModuleC_perSD_adj_DIPSS_Age_Sex": 0.686,
+      "Multivar_ModuleC_High_adj_DIPSS_Age_Sex": 0.6861,
+      "Multivar_kTSP_perSD_adj_DIPSS_Age_Sex": 0.6862,
+      "Clinical_Plus_MPN24_Base": 0.7943,
+      "Multivar_ModuleC_perSD_adj_DIPSS_Age_Sex_MPN24": 0.7975,
+      "Multivar_kTSP_perSD_adj_DIPSS_Age_Sex_MPN24": 0.7966
+    },
+    "delta_c_moduleC_over_clinical": -0.0003,
+    "delta_c_ktsp_over_clinical": -0.0001,
+    "univar_moduleC_perSD": {
+      "model": "Univar_ModuleC_perSD",
+      "n_patients": 358,
+      "n_deaths": 172,
+      "covariate": "Module_C_BM_Immature_z",
+      "log_HR": 0.3372,
+      "SE": 0.083,
+      "HR": 1.4011,
+      "HR_95CI_lo": 1.1907,
+      "HR_95CI_hi": 1.6487,
+      "HR_95CI_str": "1.40 (1.19\u20131.65)",
+      "wald_z": 4.062,
+      "wald_p": 4.8749720091188924e-05,
+      "model_c_index": 0.5993
+    },
+    "univar_moduleC_high": {
+      "model": "Univar_ModuleC_HighVsLow",
+      "n_patients": 358,
+      "n_deaths": 172,
+      "covariate": "Module_C_High",
+      "log_HR": 0.5278,
+      "SE": 0.1555,
+      "HR": 1.6952,
+      "HR_95CI_lo": 1.2499,
+      "HR_95CI_hi": 2.2992,
+      "HR_95CI_str": "1.70 (1.25\u20132.30)",
+      "wald_z": 3.395,
+      "wald_p": 0.0006873436286934898,
+      "model_c_index": 0.5697
+    },
+    "multivar_moduleC_perSD_adj_clinical": {
+      "model": "Multivar_ModuleC_perSD_adj_DIPSS_Age_Sex",
+      "n_patients": 358,
+      "n_deaths": 172,
+      "covariate": "Module_C_BM_Immature_z",
+      "log_HR": 0.1477,
+      "SE": 0.0931,
+      "HR": 1.1591,
+      "HR_95CI_lo": 0.9658,
+      "HR_95CI_hi": 1.3911,
+      "HR_95CI_str": "1.16 (0.97\u20131.39)",
+      "wald_z": 1.586,
+      "wald_p": 0.11262675497692887,
+      "model_c_index": 0.686
+    },
+    "multivar_moduleC_high_adj_clinical": {
+      "model": "Multivar_ModuleC_High_adj_DIPSS_Age_Sex",
+      "n_patients": 358,
+      "n_deaths": 172,
+      "covariate": "Module_C_High",
+      "log_HR": 0.2859,
+      "SE": 0.1621,
+      "HR": 1.331,
+      "HR_95CI_lo": 0.9687,
+      "HR_95CI_hi": 1.8287,
+      "HR_95CI_str": "1.33 (0.97\u20131.83)",
+      "wald_z": 1.764,
+      "wald_p": 0.07773165671357228,
+      "model_c_index": 0.6861
+    },
+    "multivar_moduleC_perSD_adj_clinical_mpn24": {
+      "model": "Multivar_ModuleC_perSD_adj_DIPSS_Age_Sex_MPN24",
+      "n_patients": 358,
+      "n_deaths": 172,
+      "covariate": "Module_C_BM_Immature_z",
+      "log_HR": -0.293,
+      "SE": 0.0954,
+      "HR": 0.746,
+      "HR_95CI_lo": 0.6188,
+      "HR_95CI_hi": 0.8994,
+      "HR_95CI_str": "0.75 (0.62\u20130.90)",
+      "wald_z": -3.071,
+      "wald_p": 0.002130172614646878,
+      "model_c_index": 0.7975
+    },
+    "univar_ktsp_perSD": {
+      "model": "Univar_kTSP_perSD",
+      "n_patients": 358,
+      "n_deaths": 172,
+      "covariate": "prob_Frozen_kTSP_z",
+      "log_HR": 0.2777,
+      "SE": 0.0829,
+      "HR": 1.3201,
+      "HR_95CI_lo": 1.122,
+      "HR_95CI_hi": 1.5531,
+      "HR_95CI_str": "1.32 (1.12\u20131.55)",
+      "wald_z": 3.348,
+      "wald_p": 0.0008140461121930986,
+      "model_c_index": 0.5857
+    },
+    "multivar_ktsp_perSD_adj_clinical": {
+      "model": "Multivar_kTSP_perSD_adj_DIPSS_Age_Sex",
+      "n_patients": 358,
+      "n_deaths": 172,
+      "covariate": "prob_Frozen_kTSP_z",
+      "log_HR": 0.1209,
+      "SE": 0.0911,
+      "HR": 1.1286,
+      "HR_95CI_lo": 0.944,
+      "HR_95CI_hi": 1.3493,
+      "HR_95CI_str": "1.13 (0.94\u20131.35)",
+      "wald_z": 1.327,
+      "wald_p": 0.18448169777200918,
+      "model_c_index": 0.6862
+    },
+    "multivar_ktsp_perSD_adj_clinical_mpn24": {
+      "model": "Multivar_kTSP_perSD_adj_DIPSS_Age_Sex_MPN24",
+      "n_patients": 358,
+      "n_deaths": 172,
+      "covariate": "prob_Frozen_kTSP_z",
+      "log_HR": -0.1757,
+      "SE": 0.0909,
+      "HR": 0.8389,
+      "HR_95CI_lo": 0.702,
+      "HR_95CI_hi": 1.0024,
+      "HR_95CI_str": "0.84 (0.70\u20131.00)",
+      "wald_z": -1.934,
+      "wald_p": 0.05316493441175174,
+      "model_c_index": 0.7966
+    },
+    "km_risk_table": [
+      {
+        "group": "Module C Low",
+        "median_cutoff": 0.8814,
+        "yr_0": 179,
+        "yr_2": 130,
+        "yr_4": 79,
+        "yr_6": 31,
+        "yr_8": 11,
+        "yr_10": 4
+      },
+      {
+        "group": "Module C High",
+        "median_cutoff": 0.8814,
+        "yr_0": 179,
+        "yr_2": 107,
+        "yr_4": 53,
+        "yr_6": 26,
+        "yr_8": 10,
+        "yr_10": 2
+      }
+    ]
+  },
+  "mpn_subtype_7center_loceo": {
+    "us_gran_strict_loceo_subtypes": [
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "PV",
+        "n_mpn": 28,
+        "regime": "Naive_8Study_LOCO_Orig",
+        "AUROC_vs_Reactive": 0.9032,
+        "Sens_at_0.5": 0.75,
+        "MeanP": 0.7244
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "PV",
+        "n_mpn": 28,
+        "regime": "Strict_7Center_LOCeO_Orig",
+        "AUROC_vs_Reactive": 0.6823,
+        "Sens_at_0.5": 0.3571,
+        "MeanP": 0.3864
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "PV",
+        "n_mpn": 28,
+        "regime": "Strict_7Center_LOCeO_7LinResid_OLS",
+        "AUROC_vs_Reactive": 0.9247,
+        "Sens_at_0.5": 0.8214,
+        "MeanP": 0.7812
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "PV",
+        "n_mpn": 28,
+        "regime": "Strict_7Center_LOCeO_7LinResid_HCOnly",
+        "AUROC_vs_Reactive": 0.8937,
+        "Sens_at_0.5": 0.5,
+        "MeanP": 0.5128
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "PMF_MF",
+        "n_mpn": 18,
+        "regime": "Naive_8Study_LOCO_Orig",
+        "AUROC_vs_Reactive": 0.8725,
+        "Sens_at_0.5": 0.8333,
+        "MeanP": 0.7727
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "PMF_MF",
+        "n_mpn": 18,
+        "regime": "Strict_7Center_LOCeO_Orig",
+        "AUROC_vs_Reactive": 0.7979,
+        "Sens_at_0.5": 0.6667,
+        "MeanP": 0.6613
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "PMF_MF",
+        "n_mpn": 18,
+        "regime": "Strict_7Center_LOCeO_7LinResid_OLS",
+        "AUROC_vs_Reactive": 0.9677,
+        "Sens_at_0.5": 0.8889,
+        "MeanP": 0.8684
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "PMF_MF",
+        "n_mpn": 18,
+        "regime": "Strict_7Center_LOCeO_7LinResid_HCOnly",
+        "AUROC_vs_Reactive": 0.978,
+        "Sens_at_0.5": 0.8889,
+        "MeanP": 0.7726
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "ET",
+        "n_mpn": 47,
+        "regime": "Naive_8Study_LOCO_Orig",
+        "AUROC_vs_Reactive": 0.8051,
+        "Sens_at_0.5": 0.617,
+        "MeanP": 0.6215
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "ET",
+        "n_mpn": 47,
+        "regime": "Strict_7Center_LOCeO_Orig",
+        "AUROC_vs_Reactive": 0.7398,
+        "Sens_at_0.5": 0.5106,
+        "MeanP": 0.4881
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "ET",
+        "n_mpn": 47,
+        "regime": "Strict_7Center_LOCeO_7LinResid_OLS",
+        "AUROC_vs_Reactive": 0.9202,
+        "Sens_at_0.5": 0.8298,
+        "MeanP": 0.7563
+      },
+      {
+        "scope": "US_Gran_GSE54644_StrictOutOfCenter",
+        "subtype": "ET",
+        "n_mpn": 47,
+        "regime": "Strict_7Center_LOCeO_7LinResid_HCOnly",
+        "AUROC_vs_Reactive": 0.9212,
+        "Sens_at_0.5": 0.5532,
+        "MeanP": 0.5237
+      }
+    ]
+  },
+  "mile_clean_roc_audit_note": "The cross-compartment 'AML-M4Eo BM vs Reactive Blood k-TSP (AUC=0.999)' curve was removed as a bone-marrow-vs-whole-blood batch artifact (in MILE, Healthy BM k-TSP mean=0.82 exceeds AML-M4Eo=0.52; within-MILE AML-M4Eo vs Healthy BM k-TSP AUROC=0.0326, M2-ElasticNet AUROC=0.369, confirming AML-M4Eo requires mandatory morphologic/cytogenetic exclusion prior to chronic eosinophilia scoring)."
+}

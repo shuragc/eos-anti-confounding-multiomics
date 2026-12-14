@@ -1,0 +1,46 @@
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Python / R caches & local virtual environments
+__pycache__/
+*.pyc
+.venv/
+.licenses/
+uv.lock
+.Rhistory
+.RData
+.Rproj.user/
+
+# Public raw/processed third-party genomic datasets (download via src/01, src/12 & download_emtab14010.py)
+data/
+
+# Large cell-level single-cell score dumps & OneDrive conflict copies
+results/scrna/*_cell_scores.csv.gz
+results/qc/*-EVAX.csv
+
+# Unpublished manuscript Word drafts, cover letters & legacy pre-revision drafts
+manuscript/*.docx
+manuscript/Genome_Medicine_Submission/
+manuscript/Manuscript_*
+manuscript/Supplemental_Material_*
+manuscript/Blood_*
+manuscript/figures/
+manuscript/supplemental_figures/
+manuscript/references_verified.json
+manuscript/references_expanded_verified.json
+manuscript/EndNote_*.md
+manuscript/EOS_Framework_References.*
+manuscript/Supplemental_Tables_S1_to_S12.xlsx
+Research_Report_Bulk_ML_and_scRNA_Validation.md
+Study_Design_Bulk_ML_and_scRNA_Validation.md

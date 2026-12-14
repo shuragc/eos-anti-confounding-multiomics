@@ -1,0 +1,13 @@
+cohort,arm,n_with_age,age_median_IQR,signature,age_spearman_rho,age_p,age_confounded_flag
+GSE300470,neoplastic,358,66.0 [58.0-73.0],prob_kTSP,0.041,0.4389016148569471,False
+GSE300470,neoplastic,358,66.0 [58.0-73.0],Module_C_BM_Immature,0.0985,0.0626546141085352,False
+GSE300470,neoplastic,358,66.0 [58.0-73.0],Net_Module_Score,0.0694,0.18989900730846812,False
+GSE207751,reactive,42,39.5 [28.2-52.0],prob_kTSP,-0.0818,0.6065032179367121,False
+GSE207751,reactive,42,39.5 [28.2-52.0],Module_C_BM_Immature,0.0167,0.916374188197357,False
+GSE207751,reactive,42,39.5 [28.2-52.0],Net_Module_Score,0.097,0.5411831666152982,False
+GSE137338,reactive,49,15.0 [10.0-33.0],prob_kTSP,-0.2915,0.042154288341752805,False
+GSE137338,reactive,49,15.0 [10.0-33.0],Module_C_BM_Immature,-0.0813,0.578542927108406,False
+GSE137338,reactive,49,15.0 [10.0-33.0],Net_Module_Score,-0.0529,0.7182563280606454,False
+GSE325135,reactive,22,59.0 [51.0-74.8],prob_kTSP,0.1888,0.40008751680237675,False
+GSE325135,reactive,22,59.0 [51.0-74.8],Module_C_BM_Immature,-0.0175,0.9382508360316135,False
+GSE325135,reactive,22,59.0 [51.0-74.8],Net_Module_Score,0.0583,0.7967192129981759,False

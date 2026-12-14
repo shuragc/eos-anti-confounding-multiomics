@@ -1,0 +1,23 @@
+[project]
+name = "eos-reactive-vs-neoplastic"
+version = "0.1.0"
+description = "Cross-cohort Bulk ML classifier and single-cell validation for reactive vs neoplastic eosinophilia"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scipy>=1.13",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.5",
+    "xgboost>=2.1",
+    "lightgbm>=4.5",
+    "shap>=0.46",
+    "scanpy>=1.10",
+    "anndata>=0.10",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "openpyxl>=3.1",
+    "pyyaml>=6.0",
+    "requests>=2.32",
+    "tqdm>=4.66",
+]
